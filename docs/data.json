@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T04:00:05.749Z",
+ "updated": "2026-11-30T07:21:29.567Z",
  "leagues": {
   "epl": {
    "name": "프리미어리그",
@@ -331,9 +331,15 @@
    ],
    "news": [
     {
-     "title": "같은 수비진, 반복된 참사... 맨유가 낭비한 4년 [EPL] - www.newsq.co.kr",
+     "title": "미국 자본이 삼킨 유럽 축구…92개 잉글랜드 구단 중 40곳에 투자, 앞으로도 이어질까 - 경향신문",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RVVpSMmxTY2xXbm1lbnFRVlpvTGVuYU9TRmZJemJLdF93Qk9RSUVnb3JPbnNFS3ZJaE1VTW9FZnBIdHlFckItQ2xnQWs3QjJWSTVnYlVpbGdNd9IBX0FVX3lxTE5aMHpYR01Xc01kbkY1eE1ESVVZbmJoUGlrWW1vdDVyQmltQ25uNmtJYW5YdDdwWGVxUzJXaFRNMHdpakRsLUVrMk5KVjgyUUtLRC1tT3lELXJNdEF4NHpv?oc=5",
+     "src": "경향신문",
+     "date": "Mon, 30 Nov 2026 05:20:00 GMT"
+    },
+    {
+     "title": "같은 수비진, 반복된 참사... 맨유가 낭비한 4년 [EPL] - 스포츠Q",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Laks0VGg5cGk1UDA5QWFIR01IZThXMEZlT19KaDFReEhtZlczNUNkcmhsWTZlZm54VWJvQ2pVSWkzR29vM3NvVzdROV9tMDc5SDdBTWg5bXEyME9BMjFZaWZoaVFSbVZnLVE?oc=5",
-     "src": "www.newsq.co.kr",
+     "src": "스포츠Q",
      "date": "Mon, 30 Nov 2026 00:23:43 GMT"
     },
     {
@@ -359,12 +365,6 @@
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zeEVKQW1mOVY2QTh1cHFPdzJ4U2E3MGpkQTZPZmFFMmZ2T3YzRzVCcHd6NWxweEVKS0dtaWwwYXd2U0ZEYmF4cXctNkprTjgyXzhQVHFkRE43TURL?oc=5",
      "src": "뉴스핌",
      "date": "Mon, 30 Nov 2026 03:03:00 GMT"
-    },
-    {
-     "title": "[공식발표] 맨체스터 시티 불만 폭발, 아스널전 오심 주장하며 이례적 공식 성명...\"여러 판정에 매우 실망, 공식 대응 예정\" - SPOTV NEWS",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55SGlsdUR4ZUU1UUQ4LXNOdmdpR2ZVZUlmNG83OVJQYzZrakFPQ0dTVWFIWFhkWjgta1dEWmE0enA3Q1hFV1gwcHU1UHhidVZMQzBHdUh2NW5JV3plRENwNlZNTWFvMDNTTngteEpNNW8?oc=5",
-     "src": "SPOTV NEWS",
-     "date": "Mon, 30 Nov 2026 02:00:00 GMT"
     }
    ]
   },
@@ -698,16 +698,10 @@
    ],
    "news": [
     {
-     "title": "11월 29일 오늘 축구 경기 일정: 프리미어 리그, 라리가, 세리에 A, V리그 - Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX3dLd1hyc3U2RWVpN05ibzdvQUlKd1AwdFlqdmxJdG1MZ016WVQyNGppLVJJTXJMd2o5dVNOTV8zeUtKQnhZQkFhUHRvVEt0VWFnMlFqLUtBN1ZIeGVYREwyUHdPcXE2enpNa3hRS18weHBLb0w3LTdEVk9mRFR0RG9EUmdCWnBEb3JrZFJfNWg2WV9YeUtDbDNRRkxUU0cxbWJRX0ZR?oc=5",
-     "src": "Vietnam.vn",
-     "date": "Sat, 28 Nov 2026 23:56:34 GMT"
-    },
-    {
-     "title": "스페인 축구리그 '라리가' 팬 플랫폼 해킹 - 지디넷코리아",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuVTFZMXNHRHFHNzNaXzJONnZrblA2YmV2SWpsM3hjS0pKTlplbzlGVUVIR0M2Y1hMejl6Snl3VjBEdUtlYjViWmxXQ2Q0VUl4NE5Gcmhn?oc=5",
-     "src": "지디넷코리아",
-     "date": "Mon, 23 Nov 2026 13:39:47 GMT"
+     "title": "‘홈팀 승리는 단 1경기, 1등 적중도 단 1건’… 축구토토 승무패 72회차 결과 발표 - 이데일리",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUGZYRG5kTk1HdWNlSGFkWkNkTmxhd0IyeGl6bHhrQnJfNGxrcFNObHIxNDBIOEdYM1o4MDAyOGZKdDhjNm50T2pmam5XRmRUY0kzN3NuUVg3a3g4bElpRU5DUUdOUzVZcTNQOTdrQ2hwb21JcnJVdVdobnNWQVc0aA?oc=5",
+     "src": "이데일리",
+     "date": "Mon, 30 Nov 2026 04:13:02 GMT"
     },
     {
      "title": "[라리가·리뷰] ‘터졌다!’ 이강인 ‘74일’ 기다림, 마침내 득점포 가동 ‘선발+70분 활약+1득점→AT·마드... - 스포츠경향",
@@ -716,22 +710,28 @@
      "date": "Sat, 28 Nov 2026 20:16:00 GMT"
     },
     {
-     "title": "라리가 에스파 대 헤타페 축구 예측 - Laodong.vn",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYTJHX24yS2MzVnlpaW9UODdhQmJhcnozNVBKMDRyN1hEamFTWC1aUHgyeVRZOXpTRzRnbmctLUg1OHRNR1BIUjJ5QTZ1NFVtOHpMalV4SjRtNHh1SEdkbXR3SXhMdDRsRV9tWFhWZ0JpclBBeV9RcG91dHNTQW1oaVoyeDE1R3c2cldjZHh5T2l5WWFpLUVId1FidnRGR1E?oc=5",
-     "src": "Laodong.vn",
-     "date": "Mon, 30 Nov 2026 02:58:21 GMT"
+     "title": "11월 29일 오늘 축구 경기 일정: 프리미어 리그, 라리가, 세리에 A, V리그 - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX3dLd1hyc3U2RWVpN05ibzdvQUlKd1AwdFlqdmxJdG1MZ016WVQyNGppLVJJTXJMd2o5dVNOTV8zeUtKQnhZQkFhUHRvVEt0VWFnMlFqLUtBN1ZIeGVYREwyUHdPcXE2enpNa3hRS18weHBLb0w3LTdEVk9mRFR0RG9EUmdCWnBEb3JrZFJfNWg2WV9YeUtDbDNRRkxUU0cxbWJRX0ZR?oc=5",
+     "src": "Vietnam.vn",
+     "date": "Sat, 28 Nov 2026 23:56:34 GMT"
     },
     {
-     "title": "이강인 라리가 3호골 폭발! \"GK 믿을 수 없다는 표정\" 스페인 현지도 감탄... 시메오네 감독도 환호 - 스타뉴스",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91NW53Wm11UlBRTXNxV0lYbzNIZkFfR0VDTDhJbzBsTmdoOG9wTzhJbndKS2RLclBuRlBqV0xtRnNUZC12ODBKQ08xZ2pnWUxWamlfWEw1V0E2NVZWZVNTTzVMNUxkVE0wTXQ0ZzRVTWRoOTBMdHc?oc=5",
+     "title": "[라리가 STAR] '2027 발롱도르 페이스'...13경기 18골-유럽 5대리그 득점 1위! 하피냐, 케인 떠오르는 득점력 과시 - 인터풋볼",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fSHFlU29BekZDR25teHdiMDRmemI1MENWMnZnaEc1V3hWYkRtQ3RCQlZkbWpkeVRsV1JDRUpLaTU5TmRYbmdaMGNwN1VxdXhnQS1nVWlzNHEzTXktSTlMVzV1NkJhbGZwc29yU0ZNTzVNdGlT?oc=5",
+     "src": "인터풋볼",
+     "date": "Mon, 30 Nov 2026 04:40:00 GMT"
+    },
+    {
+     "title": "\"메시가 떠오른다\" 얼마나 잘하길래 \"유럽 5대 리그 득점 1위\"... 하피냐, '머리+오른발+왼발' 퍼펙트 해트트릭 대폭발 - 스타뉴스",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjWllsSGw3RzBYdmZIUE96RlY3TnFzSjdVTF9PLXJiWkJvdUM4VlcteGJHbXYwNVM3QUtIZ183MWdmZGw5VTAzRUVJVk9kVDVpdHRPTHd4RlZuS3otaEhXSHN5YWI5bGtkUk5JRVJXZ0MzN1plS2c?oc=5",
      "src": "스타뉴스",
-     "date": "Sat, 28 Nov 2026 18:29:37 GMT"
+     "date": "Mon, 30 Nov 2026 04:07:53 GMT"
     },
     {
-     "title": "이강인, 왼발로 시즌 3호골…아틀레티코, 엘체에 3-2 승 - 한겨레",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ETFRyaGNmcFBhZjJyc2U3cGtZcUlaWXpMdG9sTVhTb281TmRwOG4tZjY5Y3I3UmVJOWVnMlFGSzNFM3RWN01ob2NfN1NWUlVfMlQwbjlzaXBxVkFxbWdCdVBwREY?oc=5",
-     "src": "한겨레",
-     "date": "Sun, 29 Nov 2026 02:40:00 GMT"
+     "title": "'자신감 충전' 이강인, FC 바르셀로나 정조준...\"최선의 방법으로 준비해 승리 거두도록 노력\" - 스포탈코리아",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUFBOTHNfbDFPS1RzMXptT1hwMXdoekxZYWZkWlFtdFk2dzZHWWhFd0JoeXFGai15SXZ6ZjVWRHdkTGtkMHJsbzNDTncwYWZjY2s1SW5uZWh4eV9ZOVlsd0ZlQ0JtLUwxVXBSZnlIaDB4RzVsX1g1RTB4dkk4ME5rbTh3?oc=5",
+     "src": "스포탈코리아",
+     "date": "Mon, 30 Nov 2026 02:50:00 GMT"
     }
    ]
   },
@@ -1071,6 +1071,12 @@
      "date": "Thu, 26 Nov 2026 07:15:02 GMT"
     },
     {
+     "title": "11월 30일 축구 경기 생중계 일정: 아르헨티나 U17 vs 멕시코, 스페인 vs 우즈베키스탄 - Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbjY5cUZZbE0teVY1UmFwT2pPOVJMVmk5XzNQMTlLSV96akxnSWg5aTFnVVIzVDFSZ0ptMVJoeVpUVW5YeVREVDVEcmlHMERnNEgwODAzWm92YUJBcl9EOVdmdElvZkZidEd4YlNLWnFUTEprU3FXR2U5NExDRDJzXzE1aEJjWkhVS0RpZmd5S0NGY2pKeG5OMkIzZG8zQk9iSERNZEYxWnlUUWJ6TWR6Sw?oc=5",
+     "src": "Vietnam.vn",
+     "date": "Mon, 30 Nov 2026 07:11:32 GMT"
+    },
+    {
      "title": "플라멩구, 브라질 세리에 A 우승… GAC, 축구로 브라질 입지 강화 - 일간제주",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12eTRCVi12ZlRoTjdsMGZub3Z2T1dvd0dENl9rTFZTdF9TcHhZSHVSQ0VrZVMzTm0tbTBCWWwwWUVPeDgyOW04MHk4UGpBdktRSGNsWGh3eEFvR3RKMENiYm9feTRncmx6dC1v?oc=5",
      "src": "일간제주",
@@ -1083,22 +1089,16 @@
      "date": "Sun, 29 Nov 2026 21:40:00 GMT"
     },
     {
-     "title": "축구 경기 일정 11월 30일: U17 월드컵 32강전 개막. - Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWTJjUDFudWx6enlJQ3pXOHR2b25iZEw0b0hZdzNjT3F5Ymp0Z2NZZ3RzMHdTNVNwUndnS2R0R2NxYXZnd0p2cU8tZTR4ZTI3ck13MXQyVVNnaEF6OGg4ZkpkSXdrRGJDOHRhT2dRYzZUTzVqakp1ODhCenpKUFBweWhCMTlScWVyb1NrcFRIMlc?oc=5",
-     "src": "Vietnam.vn",
-     "date": "Mon, 30 Nov 2026 00:19:58 GMT"
-    },
-    {
      "title": "코모, 돌풍의 팀을 넘어 그냥 강팀! 유벤투스에 3-0 완승 거두며 4강 질주 계속 - 풋볼리스트",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83d3hGX21od3BJcmJmVXI4V2tiY25FOHJNNFh3VWZlOGZtRFdSRU0xRTlBdC1tZ0tJRlAySkxuZHdVU3BJSFMtY0ZEUDNWOC1JTlI0MVNrcTdkbkNacHJTMUNkRmxQSzFnWHI1WDlMcTc3Zw?oc=5",
      "src": "풋볼리스트",
      "date": "Sun, 29 Nov 2026 23:36:25 GMT"
     },
     {
-     "title": "‘소울레 멀티골’ AS로마, 몬차 4-0 완파…선두 라치오 맹추격 - 이투데이",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5sWjhsYlFNX0JkTkpSaDI5b0s4WGdKWWd0UTlHRmRROUpSSThuYmtyRzBXbnRUc2FaVXBqa0RJWFl2M1V4cGg4eXF0ZzN0RzZoN3hEbQ?oc=5",
-     "src": "이투데이",
-     "date": "Mon, 30 Nov 2026 01:30:00 GMT"
+     "title": "세리에 A 레체 대 아탈란타 경기 예측 - Laodong.vn",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ0NZb28yeHRGa2RjY0NJYXNjN1kwckgtLWlHUi1hLU0zemt2dXdQcmNBeDNmQ3VIWHctQVFnMGlad2p3cWVHTjNqamVhSUM2S2xnanNLUlZTZmRkVVFxSlhPcHVxOW1aaWM3UUs0d3JyZDlsSW0xaDQ1eEU4WjR4ano3T1hOTjNOMW1FS1kxWnNDTU9aMUoyR2FR?oc=5",
+     "src": "Laodong.vn",
+     "date": "Mon, 30 Nov 2026 05:44:04 GMT"
     }
    ]
   },
@@ -1414,40 +1414,40 @@
    ],
    "news": [
     {
-     "title": "설영우, 리그 2경기 연속 교체출전…아우크스부르크 2연승 - 연합뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mZWlsdXYwRnAyX1pQQUZfcTJ5cFFMOEI0SVNkeUg1OTVEX0hxRDNuMGNCbzg0QjBXbXhEam9VSDZSdG40dXM3OTBKZHdEQW1oeXdGUlJ0TktLYjDSAWBBVV95cUxNaEVrd0FrVk8wWGJhenN2YnNfSV9ZX3RDUlVZNnZqTW10dFAxTm5vN2pYOXVhZUViRzhVRXd6Zm9WMDJuV2hRbEIzX01seFF4X3J4d2Vkb1g1U1d3SzZsZ3I?oc=5",
-     "src": "연합뉴스",
-     "date": "Sun, 29 Nov 2026 23:27:03 GMT"
-    },
-    {
-     "title": "'독일 전설 GK' 뮌헨 노이어, 현역 은퇴 시사…\"남은 시간 즐기겠다\" - 뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10Zk5fbmh3SjZJbU9uT2lzN2VNbHc4WWV3SmhsRkhCdk1hUk5WVHZjeVBjaHZNQjJMNm9TZDRJaVM3bEU3SU40RGtubUh4cmJQZ2RPUFlBbDFzLW9K?oc=5",
-     "src": "뉴스핌",
-     "date": "Mon, 30 Nov 2026 02:12:00 GMT"
-    },
-    {
-     "title": "다름슈타트 98 2026/27 스쿼드: 2. 분데스리가 출전 선수·등번호·기록 | All Football - 懂球帝",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfb2c5czJkYXNGeHY4ZVZfbVh0dkZ4czNVR3lQbVNCUjIwSTNvMXBWd1hfM0UyNEE4ZXpqbzQ2aUhEV2lmTVI3LVJGdFJJNWw0MkNrc2diRGR3WFU?oc=5",
-     "src": "懂球帝",
-     "date": "Sun, 29 Nov 2026 18:06:21 GMT"
-    },
-    {
      "title": "설영우 2경기 연속 교체 출전…아우크스부르크 2연승 - 뉴시스",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwMFlNSkl2SGNHV1o2SWNmdl8yY3JIdlBOX2tNUmtOb1JuczJxMElQTHFQcnlqSjJFTDVSRmN4Zi1GWEs1SUNfNHVQRUtiWUt5R0lYTUJUX0tnemRYX0tjWtIBeEFVX3lxTE8wdk1uTlg4V2VZaGdJVll0cGpHZWl0Y1VTSk9UUmpadGY2STVZaUUzMFBzZkswUHNZaHVKb2pMdjcwZE5MQWthX2t4WWRYNWN2ZWZvZ0dBeHNsWDctWHd0M3VVTVAxRXk5UW9IWXJhd0hlTFRZM2tDQw?oc=5",
      "src": "뉴시스",
      "date": "Mon, 30 Nov 2026 00:52:13 GMT"
     },
     {
-     "title": "英 BBC·美 ESPN 일제히 보도…'축구 역사를 바꾼 골키퍼' 결국 떠난다! 40세 노이어 은퇴 시사 \"내년 여름 이후에도 뛸 것으로 생각하지 않아\" - SPOTV NEWS",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XdkdfTjdFYUMyNnVmODl3WlFubWxwWTBNM25rcHdMYlE4cWtkNUpxRGJKU05wY2ZGV3UwSWpxWFJ5V0lIa3lqdjN6VVBEYTRYa3VZdFFhY3paenB5TU0zVVZVSnhjWVpZN0Zrempaa1M?oc=5",
-     "src": "SPOTV NEWS",
-     "date": "Sun, 29 Nov 2026 22:22:01 GMT"
+     "title": "샬케 1-8 대패 참사... \"황희찬은 '분데스리가 수준 아니다\" 혹평 - 오마이스타",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTWmkzYW5fVXRSRlhiZDU5N3QwaVBxMm90aEkxWE84R0FQbmM2RW1teDMwNUYtS3piRVcwWlVSb0VLMFlIM05pNWNNby0wRHZvamUwcjJoSWdKMVRmWTV5QVJvWi1SbU5QYUZmVUJIUlZEMnZ5a09WWDFFU3VoUdIBdEFVX3lxTE91bENIWjg5THFobHY5Q2oyTUlScFNkVWNVYzY5M0xIVmNZQ1Y5WWJBaFN2TURjVlZmZ0t4SnlMOUcxV0VhUjU0aHkySFJYc1NhNnlmQ0ZXUllZUnVuRUFjLTA2N0EzSkJjMDhjdlVOWEJ5S0Vn?oc=5",
+     "src": "오마이스타",
+     "date": "Sun, 29 Nov 2026 07:29:00 GMT"
     },
     {
-     "title": "獨 설영우, 2G 연속 교체 출전…양현준, 인종 차별 피해 당해 - 아시아투데이",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yemZmVVNycmw0ZE9yS1p6aUh1eHY3el9LMU9nY0NqQ2NBcWs1Y1dlN203R19NWEptVDg2YWVSeVBEWWNPbW1vY00xRlBEckxxNGg1SWRXM2k4dWpVNnBjR3o0a2lCSnlvQWVuSEt3?oc=5",
-     "src": "아시아투데이",
-     "date": "Mon, 30 Nov 2026 00:22:26 GMT"
+     "title": "국가대표 풀백인데? '벤치로 밀려난 설영우, 분데스리가 주전 경쟁 뒤졌다' 소속팀 아우크스부르크 4-0 대승에도 웃지 못했다 - 네이트",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VYVdmeHgzVnNtNlpEUWJFSXFFRWZqSC0zWV9XV3dnTVZzWGhnMXN4YjhMQlNzdWtpY1RkZ3JIWjZtQmxYSThGbEEySTZLcDhab293NVFB?oc=5",
+     "src": "네이트",
+     "date": "Mon, 30 Nov 2026 02:35:00 GMT"
+    },
+    {
+     "title": "설영우, 리그 2경기 연속 교체출전…아우크스부르크 2연승 - 연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mZWlsdXYwRnAyX1pQQUZfcTJ5cFFMOEI0SVNkeUg1OTVEX0hxRDNuMGNCbzg0QjBXbXhEam9VSDZSdG40dXM3OTBKZHdEQW1oeXdGUlJ0TktLYjDSAWBBVV95cUxNaEVrd0FrVk8wWGJhenN2YnNfSV9ZX3RDUlVZNnZqTW10dFAxTm5vN2pYOXVhZUViRzhVRXd6Zm9WMDJuV2hRbEIzX01seFF4X3J4d2Vkb1g1U1d3SzZsZ3I?oc=5",
+     "src": "연합뉴스",
+     "date": "Sun, 29 Nov 2026 23:27:03 GMT"
+    },
+    {
+     "title": "[분데스·리뷰] ‘충격 또 충격!’ 황희찬 대참사···1-8 믿을 수 없는 완패→6년 만에 당한 굴욕, 파더보른... - 스포츠경향",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14VW9qb3FKTWVjVTU0WDBCbklEVGd5VTFqVTFhcXdSVjMzU21tNXIwN0pmaWR1OU5JNkU4MzEyRG9rTVNGZjBBaDB0bTVRTmdzdDY1SlRHYXNwZ3dteGfSAWNBVV95cUxNQ3l0em9KZERMdDJwbndRUms2b2lPd3IzUnQzSU9qdWJzTjRXSGZGUEh4S0VFenFTU1ZiaFVaTkV3RmpzU2p0eUhsZ0lxeFhLaE05enFTUWJLUGF3MFN0X2g5UWM?oc=5",
+     "src": "스포츠경향",
+     "date": "Sat, 28 Nov 2026 18:37:00 GMT"
+    },
+    {
+     "title": "'韓 국가대표 공격수' 황희찬, 어쩌나...\"역사상 최악, 분데스리가 수준 미달\", \"어정쩡하다\" 팀 득점력 부진에 獨 언론·레전드 혹평 세례 - 스포탈코리아",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTGJQNE5vdU9aamhWMEJPTFNoZlgxVGw5M05NVjlBUXBVeUNuZlVJZl80SVNUei1XVzRub2lVWnlQUktDckg5STAyWmlqVGh1WFEyTm14U2dTNDdNQTBST3RHd0p2LU4yZkNLbENLWjJDUHJXUXc1Wmp4VFNyYThFVDZB?oc=5",
+     "src": "스포탈코리아",
+     "date": "Fri, 27 Nov 2026 09:10:00 GMT"
     }
    ]
   },
@@ -1763,40 +1763,40 @@
    ],
    "news": [
     {
+     "title": "[오피셜] \"뮌헨전 승리 때처럼 잘하겠다\"...김민재 울렸던 동생 음바페, 형 그림자 벗어난다! 릴과 2029년까지 재계약 - 인터풋볼",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DVXV6cjVkSjVoMUNOb24zSU5tQldrcmdldkxoWmpQZGo1ZHlWTzRCaWljbHVnQjlDQTJZSHJqT1E2enVsUGxOeG9fSF81TkhkTGgyVVRzcG5vLWtFa0RtS0FMUnJFa3M5SlkyV3BMWTdIblhU?oc=5",
+     "src": "인터풋볼",
+     "date": "Mon, 30 Nov 2026 06:48:39 GMT"
+    },
+    {
      "title": "'유럽 빅리그 11번째 우승' 韓 축구 이런 커리어 없었다…이강인 또 트로피 번쩍, PSG 리그앙 5연패 → 파리에서만 10개째 - SPOTV NEWS",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02dGxvS1p3aS1XaFNwTzlJWTBqMWlSVFZjZ1Qyc3ZxaF9LTTVfZWd1MjJSSWk4RHBZOU0wend3bDI2cmVrQ0pNUnZzekp6am1XWEh0c3Nkd2Vpa2lndG1sNHNQX2ZQLThrLVRJcWlrUQ?oc=5",
      "src": "SPOTV NEWS",
      "date": "Thu, 14 May 2026 07:00:00 GMT"
     },
     {
-     "title": "리그1 2021/22 2라운드 경기 결과 - 懂球帝",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uekZaTDhKSkNnOWlaR25RQ1pwajQyX18xOWNkcFhmNEFUSk9HLXZfWnNTQ0VXODRyNGE1UUZaTUVKa0tqdUlESTl3bWFvTkNpTWc?oc=5",
-     "src": "懂球帝",
-     "date": "Wed, 25 Nov 2026 02:40:24 GMT"
-    },
-    {
-     "title": "2026 파리 생제르맹 PSG 챔피언스리그 결승전, 이강인은? - France.fr",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tdVhzc0Z0bkJNNDNYb0JIcTFRTWxKVHBXQVZsZENZWUdnZUw1WnZKellhaGdIWXdYOFQ2NnNnSE5ta2FEZjFzaDNhWXpzX2hiVlpjeHNWQ2hTQlJsVTVSSmxR?oc=5",
-     "src": "France.fr",
-     "date": "Fri, 29 May 2026 09:12:32 GMT"
-    },
-    {
-     "title": "돌아온 이강인 \"발목 이상 무!\" 리그앙 최종전 소화→UCL 결승전 '예열'... PSG, 파리 더비서 1-2 '극장 역전패' - 스타뉴스",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82dlVNNzkzLS1PUVFWSWtXcHBQX19rc2hFSnFTNEloM2ZON2FGMDFhZ3JQRXhtQnJfd2MyR1VaeTNOUjNySkZXZms0X0NTbWZjNEZJMzFwUk9qa0pDZWFvNEliLUg1OFlmUmR0aG9IM25QVy1oaEE?oc=5",
-     "src": "스타뉴스",
-     "date": "Mon, 18 May 2026 07:00:00 GMT"
-    },
-    {
-     "title": "리그앙의 '파리 봐주기'?... 랑스, 리버풀등 반발 - 금강일보",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5TUI5ZFR2R0tjM1BBWFpiRWpHSmNpa21MdkkzZjIwT0JfYV9XWUtuZVctQy1sVVdmNHpuMkxlTi1IazZCa1RVTmtNNVFOd1ptY2Z0SHk3T3Bmd1pQQWtzV2xUTzBBYm50bWc?oc=5",
-     "src": "금강일보",
-     "date": "Mon, 30 Mar 2026 07:00:00 GMT"
-    },
-    {
      "title": "이강인 프랑스 리그앙 26라운드 베스트11 선정 - 한겨레",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qbWRzN29HeE9Tc004T2FFU2t1VTV2Rkt5VEtrQjN1S3c2dXdyaG80a2VJMm04d2kycXBraGlEVmdlMHVfZ3I5d0NvOVNqdFdHX1FkNTVDeTM5LWxtblZCME5zMGk?oc=5",
      "src": "한겨레",
      "date": "Sat, 23 May 2026 07:00:00 GMT"
+    },
+    {
+     "title": "넥슨 'FC모바일', 글로벌 대회 한국 대표 선발전 'e리그앙 코리아 투어' 개최 - 지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jNnAxZzVKZWVMazloUTlNRlhMRGQ2U0tnWnNBaFVmcmVsckNibmlNa09FVG9qY3VnVVVLS3pNbzVSWjE2TndKMkhVazhiU19mLXlkaHRR?oc=5",
+     "src": "지디넷코리아",
+     "date": "Wed, 22 Jul 2026 07:00:00 GMT"
+    },
+    {
+     "title": "FC 모바일, 프랑스 프로축구 ‘리그앙 맥도날드’ 파트너십 이어간다 - 게임톡",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LTm1JSHAwMDM0Uk5pNmE5Y3cweklMSGcxWGhMUFdUT213S3dWRTJBWllrRkNIR3E0VkpFalRwcDhVamNzbFg5dUhjXzIyc0RvRmhxcllTT294TllBZFhlLVNaSmJ1cGhCUTlHWQ?oc=5",
+     "src": "게임톡",
+     "date": "Wed, 22 Jul 2026 07:00:00 GMT"
+    },
+    {
+     "title": "[리그앙] '발목 부상' 이강인, PSG 리그 우승 결정전 출전 '불발'…월드컵은 미정 - 뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zM3FUeVl0cm9YSHMyTGxuLV8xeFhFSmV2UFNUY3pjdFB0Q095UzJ3MXVpX2ppMEpDTnJjRWhxR1Njd0lNRWRMQVJzeVhZMWE5Y2I3ODc4TzdKY3gt?oc=5",
+     "src": "뉴스핌",
+     "date": "Wed, 13 May 2026 07:00:00 GMT"
     }
    ]
   }
@@ -1821,22 +1821,40 @@
    "date": "Fri, 13 Nov 2026 08:00:00 GMT"
   },
   {
-   "title": "대한축구협회, 축구국가대표팀 임시 감독으로 로베르토 모레노 선임 - 쿠키뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2Y2hSWkpGOG5ZU3RXYlJnblNDZ210bmt3amRDdlpaaHJaNmU0MUxZcnFwZzFkQTNqTE1qZWNPdDh3SV94U295d2E0ZjRGM2tfYzdCMTQ0X05oZHh4UmZmQnpaYw?oc=5",
-   "src": "쿠키뉴스",
-   "date": "Sat, 28 Nov 2026 19:44:57 GMT"
-  },
-  {
-   "title": "한국 축구, 17일 카타르와 올해 마지막 A매치…'변해야 산다!' - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16cDF3MGlsVkRxQkQ4akozR2xFYnh5SXc5cmQtblZVNjBoeU15VkFuQ2tqbGFLRm1mLVBqZm5hdUlQOUJBTUZ1UDVnaFNIT0pvM1E4TmpBc0FzSU3SAWBBVV95cUxQNzJsYXM2X0JGblM5VzgzaXBpeTlfNmxKZWpXMGE1ZTRya3NSM1BrWUtWNXBUNl9vXzhmZnNsYzVURWx6b0ZsQnVtYl9QNUxvS0N5U0luc1pGVGdQV0VvdXM?oc=5",
-   "src": "연합뉴스",
-   "date": "Sun, 15 Nov 2026 08:00:00 GMT"
-  },
-  {
    "title": "한국 축구 유망주들, 일본과 운명의 승부…U-17 월드컵 사상 첫 토너먼트 한일전 - 제민일보",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hMm1MN2F6RVo3WlFqeDRZbkdVa2Jqa2JyLThCYjU1MFltX3poTUE4cXFhVno4SmliQlA0ZEp2TWJEUmJ6a3RqZUlEd0l1T0M4MlJhZWpyazE0Sk1xUUFsd2dFN1BIZw?oc=5",
    "src": "제민일보",
    "date": "Sat, 28 Nov 2026 05:20:08 GMT"
+  },
+  {
+   "title": "축구: 국가대표팀 임시 감독에 모레노 선임 - Olympic Channel",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMV8zRzRxWjlYejBUTG9VNi1sZnBCZmlEdUNFbzB2dVFCOExxczlpX05sOGh4emljSFJlc1dzVGlYVnpYZ05aXzhjQjlfVFc0WXN1dGZwd1V5YkFfRGd0dGs3cGZRZDMxdnhaLS15RzJLcDlvQ2VITWlhOW5DTVpkcG45T2pYUnN1RFFGMWpRT2dSbHJkTEEybDdISVI0ZlppUGc?oc=5",
+   "src": "Olympic Channel",
+   "date": "Mon, 31 Aug 2026 07:00:00 GMT"
+  },
+  {
+   "title": "'축구대표팀 감독 서류 탈락' 포옛, 3달 만에 깜짝 고백 \"무조건 합격할 줄 알았다, 그런데...\" - 머니투데이 - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CVjF4elUxSUp2dk82RUNuN0Z6Znd1UlNHRHFKNDB2dGg0eTFJZmxKZGEtU2EyempraFpwSFVWUzBFaV9fVXdYM19jbUpLVnJMLUwtN1ZhQjVYUk1Eemo3NjVZbWJsZ2V4MXfSAW9BVV95cUxOTWNENzFPMUtrdlVpcGpVTWdJU0FDd1hLSmNvR1FVLXR1Qnh0QWdhU211TXNzQ25iUkxoT0FyZWNfNjkyVGd6WjY2ZFdnYkJ0SGJHTnBlS2hFeW5oVkN2Y0lseHFYQ3Noc2NkbFBCQ0U?oc=5",
+   "src": "머니투데이",
+   "date": "Fri, 27 Nov 2026 01:48:11 GMT"
+  },
+  {
+   "title": "김해FC2008, 성남전 0-2 석패로 2026시즌 대장정 마무리 - 브릿지경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GbVZ3czhNc0hPaFhkSGQ2eWJiVGFId2FiWDJvSDNvMmNETUp1RnJ0Nl9EemJac1pudXBoNi1rckFielBybkJLRjFSNjRSbGQ3c1FGLWxXOV9BUQ?oc=5",
+   "src": "브릿지경제",
+   "date": "Mon, 30 Nov 2026 03:20:00 GMT"
+  },
+  {
+   "title": "한국축구지도자협회, K리그 재정 건전화 쇄신안 재검토 촉구 - 뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ObFowRXNtZWNnMmtzSGkzX2htRms0bkExc09ic1JSV19VRVBBa2o3Q0tTYmZiVUF3SnhtamtFUmljeHNzbXowQTNNM3JjX05mOGVWeGRJTy1XTXRMRnJKZdIBeEFVX3lxTE9KeEVZUENhcldzdkxSUXhucDN3SkhNLWFSRmVqMjJnSjM2VVU0dVA0ZllsR0F5MUpjaHBqWjRsbXhrRzlpRExNRE1UVDAzTlROa3AyUmUweGU0SHg0T1VDMFpUc3VEc1Y0UGdHbHRseXdiQUhyTlZhNg?oc=5",
+   "src": "뉴시스",
+   "date": "Mon, 30 Nov 2026 05:42:05 GMT"
+  },
+  {
+   "title": "지도자협회, K리그 쇄신안 반발…\"선수 줄이는 게 쇄신인가\" - 뉴스1",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE52QmVYemJINUxpZ2x0aVJfdldBQWtaSGxlRW1FeFV6QllWdTdpSzZNa2VYbFdVb0Vlc29HNG9kNVBMa1ZNbnZVUVNMU3ZwY3VVbGJFVQ?oc=5",
+   "src": "뉴스1",
+   "date": "Mon, 30 Nov 2026 02:47:41 GMT"
   },
   {
    "title": "한국축구지도자협회, K리그 쇄신안 재검토 축구 - YTN",
@@ -1845,34 +1863,16 @@
    "date": "Mon, 30 Nov 2026 01:14:00 GMT"
   },
   {
-   "title": "\"선수 줄이는 게 쇄신?\"…지도자협회, K리그 쇄신안 재검토 축구 - 연합뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pTi16TzhYdldGbUxQaEdpbnFDaEhBRk5JdXI5LTVpQTZCS21rc0F4MktpVFEtcHptaVJsd1Q4NmgxbFBBbjViUDJmYVVkcUhNeXF3MGY1dkJEYlXSAWBBVV95cUxNRDV0ZUVZWlo1cllPcjUtcUF5d2VxX3pjbHpsUmtNZjRDZzdQaTNGb1ZfZmQtcjBhQlI3MjlBNl8zLTdLWHpLMkJLeXpWUFJSWW1pdU16Q2VyLUQtV1BiWjA?oc=5",
-   "src": "연합뉴스",
-   "date": "Mon, 30 Nov 2026 00:53:08 GMT"
+   "title": "K리그1 ‘별 중의 별’은? ‘우승 선봉장’ VS ‘기록의 사나이’ - 아시아투데이",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53REVLR0JwZlBDc2NDTmE0emR5cWVvMzhPQlBNRTZfc2ZEdmdzcEZVd25MNHZCZjR3V0NLQ29oRUdMV1Z3ZUVEZXFObE8zdXVuTDlDam0yOGI1RzkyNGNhX0Vmb3hfc3Fkb0lkREh3?oc=5",
+   "src": "아시아투데이",
+   "date": "Mon, 30 Nov 2026 04:37:07 GMT"
   },
   {
-   "title": "[프로축구] 축구지도자협회, 연맹 재정 건전화 쇄신안 반발…\"선수·지도자 희생 강요\" - 뉴스핌",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aalJVdFBZVXpzd0JrVkRRZWtwam92S0l6blI3UUNIYmxIazlUb1BPTnhLYW9IM3d4OXJfVkJ1SWpKamlSYm1VMURTNFM4aHpfdUgtTmRFaWdIUXhC?oc=5",
-   "src": "뉴스핌",
-   "date": "Mon, 30 Nov 2026 02:21:00 GMT"
-  },
-  {
-   "title": "화성FC, 정규리그 5위 확정… 창단 첫 K리그1 승격 도전 - 천지일보",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JNFplaUQ2cUpkVkZmdXZRenVYbE5nMm9xTmp6d21qMlZULW9VS1I5ODhPeW9PLWxjMUxfaVl6ZTFVdEtQYldqenpUMG15Z1VMM0poUVg0S0dJQmhmbEhTajNWQjRNZmRSd1E?oc=5",
-   "src": "천지일보",
-   "date": "Mon, 30 Nov 2026 03:02:59 GMT"
-  },
-  {
-   "title": "‘티아고 멀티골’ 전북, 울산 2-1 제압⋯현대가 더비 6연승 - 이투데이",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PV0k5bzRwUDk0OVZOTWgtbV9zTzZ2cjNxd2VadzJ0V1FhamtzR2twMjBVVklsVGN6S2RCRWFZOGFhTjFSZGViUzNIQWhpbHVZUGY2ZA?oc=5",
-   "src": "이투데이",
-   "date": "Mon, 30 Nov 2026 00:52:00 GMT"
-  },
-  {
-   "title": "울산, 전북과 현대가 더비서 1-2 패…K리그1 2위 싸움, 마지막까지 간다 - 네이트",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lLXZ0ZXN3RW1IalQwaG5MclVKZmQtYlhucVUycXpBMG10VGpsQ0I0RERGOFhmRXE3RmZxYnJXV3Nub2gyTXJWeFJpZC1sNFlOby1IU3Vn?oc=5",
-   "src": "네이트",
-   "date": "Sun, 29 Nov 2026 08:20:00 GMT"
+   "title": "[K리그] 데뷔 첫 멀티골을 기록한 FC서울 손정범 - 국제뉴스",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00M1otMHptZnJzMDI0UlB3R0NCSkNxbVdKSUJKeXBDQ3p2cjNVMThTUDE1bllMU2NQMGM1Q0NSTlVsS0NCTFhoeHFnS0t4aWx1aVFYNE5DRVlLbUtTYWVMRFYta19zNzdDMkdMNUlB?oc=5",
+   "src": "국제뉴스",
+   "date": "Sun, 29 Nov 2026 05:26:49 GMT"
   }
  ]
 }
