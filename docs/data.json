@@ -1,9 +1,16 @@
 {
- "updated": "2026-12-01T19:50:33.726Z",
+ "updated": "2026-12-01T22:36:34.739Z",
  "leagues": {
   "epl": {
    "name": "프리미어리그",
    "results": [
+    {
+     "t": "2026-12-01T20:00:00Z",
+     "h": "코번트리",
+     "a": "입스위치",
+     "hs": 2,
+     "as": 0
+    },
     {
      "t": "2026-11-29T16:30:00Z",
      "h": "아스널",
@@ -66,23 +73,9 @@
      "a": "브렌트퍼드",
      "hs": 0,
      "as": 4
-    },
-    {
-     "t": "2026-11-27T20:00:00Z",
-     "h": "노팅엄",
-     "a": "첼시",
-     "hs": 3,
-     "as": 2
     }
    ],
    "fixtures": [
-    {
-     "t": "2026-12-01T20:00:00Z",
-     "h": "코번트리",
-     "a": "입스위치",
-     "hs": null,
-     "as": null
-    },
     {
      "t": "2026-12-02T19:30:00Z",
      "h": "리버풀",
@@ -143,6 +136,13 @@
      "t": "2026-12-03T20:00:00Z",
      "h": "토트넘",
      "a": "풀럼",
+     "hs": null,
+     "as": null
+    },
+    {
+     "t": "2026-12-05T12:30:00Z",
+     "h": "첼시",
+     "a": "리버풀",
      "hs": null,
      "as": null
     }
@@ -267,6 +267,15 @@
     },
     {
      "p": 14,
+     "n": "코번트리",
+     "g": 13,
+     "w": 5,
+     "d": 0,
+     "l": 8,
+     "pts": 15
+    },
+    {
+     "p": 15,
      "n": "노팅엄",
      "g": 12,
      "w": 3,
@@ -275,21 +284,12 @@
      "pts": 12
     },
     {
-     "p": 15,
+     "p": 16,
      "n": "입스위치",
-     "g": 12,
+     "g": 13,
      "w": 3,
      "d": 3,
-     "l": 6,
-     "pts": 12
-    },
-    {
-     "p": 16,
-     "n": "코번트리",
-     "g": 12,
-     "w": 4,
-     "d": 0,
-     "l": 8,
+     "l": 7,
      "pts": 12
     },
     {
@@ -728,10 +728,10 @@
      "date": "Tue, 01 Dec 2026 06:06:12 GMT"
     },
     {
-     "title": "'EPL·라리가 출신' 보르하 바스톤, 파주와 1년 만에 작별…마지막으로 남긴 말 \"이 도시와 구단은 자격 있다\" - MHN스포츠",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WaFl1MzRNbmx3SVRmSkFoM3BiSEkwb1VnT19UWEJPeTN0WTNRMFlLQUNWSHZpQ0RJZkxXdFBpSDhCQ1lmRk9ocy1JeFhvMXhiOVZiY29ORjNLMDFSWWgyTmlmQQ?oc=5",
-     "src": "MHN스포츠",
-     "date": "Tue, 01 Dec 2026 07:47:03 GMT"
+     "title": "2026년 12월 8일 (화) 축구 경기 일정 - 懂球帝",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lLVhyTzRFZ21kQ2JEVzFsNmF2OUZ5dFIwdUNKeDBYR3RFUThiZEppa2lIQjhQUS11VUxGejlURzZtNDFtUTdWc0F2dGtDSWRxVlhsT1duUVYzdw?oc=5",
+     "src": "懂球帝",
+     "date": "Tue, 01 Dec 2026 22:30:48 GMT"
     }
    ]
   },
@@ -1065,10 +1065,10 @@
    ],
    "news": [
     {
-     "title": "축구 경기 결과·리포트 – 2026년 11월 30일 - 懂球帝",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5idVFvVjJvcXQzaVVqUmxiNWt6VFZ5Q1FCT2VVLWg5dXBsamkwVzFXQS1aYnU5YXJPaU5FRC1mU2VERG9MdktVR2RGazlhVG1hTFlTQWozMHY?oc=5",
+     "title": "2026년 12월 8일 (화) 축구 경기 일정 - 懂球帝",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lLVhyTzRFZ21kQ2JEVzFsNmF2OUZ5dFIwdUNKeDBYR3RFUThiZEppa2lIQjhQUS11VUxGejlURzZtNDFtUTdWc0F2dGtDSWRxVlhsT1duUVYzdw?oc=5",
      "src": "懂球帝",
-     "date": "Tue, 01 Dec 2026 09:32:32 GMT"
+     "date": "Tue, 01 Dec 2026 22:30:48 GMT"
     },
     {
      "title": "\"코트 속 아찔 시스루\" 이러니 10살 연하 축구선수가 반하지... 伊 미녀 리포터, 남친 뛰는 경기장 뜨자 '시선 올킬' - 머니투데이",
@@ -1083,22 +1083,22 @@
      "date": "Fri, 27 Nov 2026 03:09:00 GMT"
     },
     {
+     "title": "레체 대 아탈란타 경기 결과 (1-2): 선발 라인업·순위·통계 – 세리에A | All Football - 懂球帝",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wV2xtdS1uU2xOTjAtTXBIYWFkMHdTSy10MUdVMTNaYk41LXBvV0g2cUtYbEVVZXd3M3FMU0o3Xzd6aDZXTEtaVlZtclJxc3l0TUJj?oc=5",
+     "src": "懂球帝",
+     "date": "Tue, 01 Dec 2026 22:10:57 GMT"
+    },
+    {
      "title": "몇 년 뒤, 이 선수들은 유럽 곳곳에서 최고가 된다! ‘화끈한 공격축구+유망주 육성’ 로마의 질주 [세리에.1st] - 풋볼리스트",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Zcjg2c09vSVFjWTFzT3ZsN0M3M2dKY0xYdnotdEJFMjNudXR4bENPaFh6ZVZhdk5JWmt2bWFpckhwRVlzbTNsNEY5XzlMLUw0T2RTQmxkZzloenV5bzdhc19ScEYzdlNtdTFKQ1pGTnhXQQ?oc=5",
      "src": "풋볼리스트",
      "date": "Tue, 01 Dec 2026 05:05:11 GMT"
     },
     {
-     "title": "AC밀란, 칼리아리 1-0 제압…4연승으로 세리에A 4위 탈환 - 이투데이",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04TUN6ZERaSWd0aU1ibGt0ZnR4cnVHVUdRVlpPdEtBMG91cXg2UGNoTVB0eXZRdzJCSEJfdGVqUXRCYVpkY01Lbk9weEtvVzJMX0d3ag?oc=5",
-     "src": "이투데이",
-     "date": "Tue, 01 Dec 2026 02:02:00 GMT"
-    },
-    {
-     "title": "축구 관중 수: 리그별 평균 관중 수와 경기장 점유율 | All Football - 懂球帝",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uYzlyQ3JjbmF0VHFpZ3hIMHRCVHZrM3oxR2VNU0lWUzhHcEN4Sm4tNy1KLUE2WFNNSjZscm9xVER3MUptbFBvVl9TRHdES1dKOWNDb1VOMzZKUQ?oc=5",
+     "title": "축구 경기 결과·리포트 – 2026년 11월 30일 - 懂球帝",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5idVFvVjJvcXQzaVVqUmxiNWt6VFZ5Q1FCT2VVLWg5dXBsamkwVzFXQS1aYnU5YXJPaU5FRC1mU2VERG9MdktVR2RGazlhVG1hTFlTQWozMHY?oc=5",
      "src": "懂球帝",
-     "date": "Tue, 01 Dec 2026 19:21:27 GMT"
+     "date": "Tue, 01 Dec 2026 09:32:32 GMT"
     }
    ]
   },
@@ -1426,16 +1426,16 @@
      "date": "Mon, 30 Nov 2026 00:52:13 GMT"
     },
     {
-     "title": "국가대표 풀백인데? '벤치로 밀려난 설영우, 분데스리가 주전 경쟁 뒤졌다' 소속팀 아우크스부르크 4-0 대승에도 웃지 못했다 - 네이트",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VYVdmeHgzVnNtNlpEUWJFSXFFRWZqSC0zWV9XV3dnTVZzWGhnMXN4YjhMQlNzdWtpY1RkZ3JIWjZtQmxYSThGbEEySTZLcDhab293NVFB?oc=5",
-     "src": "네이트",
-     "date": "Mon, 30 Nov 2026 02:35:00 GMT"
-    },
-    {
      "title": "韓 축구 경사인 줄 알았는데 어쩌나…설영우, 최근 6경기 '고작 39분' 출전!→경쟁자는 시즌 첫 골+평점 8.0 - 스포탈코리아",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcHdjMHNTODhfcklleDJtbXBPcnkxNEFaMjF4WkM1UWpZcTllTUZVdUxTYS14Z25mOVlfT3dFdllXUVl4RUVRYmx3a1RCMVNrNkJMS2tyazJudnpCdDRvTnFhTGNRR3RiaEJrTHh6QzlhRE0yT3B6ZzMtbXc4eWRmU0h3?oc=5",
      "src": "스포탈코리아",
      "date": "Mon, 30 Nov 2026 09:30:00 GMT"
+    },
+    {
+     "title": "국가대표 풀백인데? '벤치로 밀려난 설영우, 분데스리가 주전 경쟁 뒤졌다' 소속팀 아우크스부르크 4-0 대승에도 웃지 못했다 - 네이트",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VYVdmeHgzVnNtNlpEUWJFSXFFRWZqSC0zWV9XV3dnTVZzWGhnMXN4YjhMQlNzdWtpY1RkZ3JIWjZtQmxYSThGbEEySTZLcDhab293NVFB?oc=5",
+     "src": "네이트",
+     "date": "Mon, 30 Nov 2026 02:35:00 GMT"
     },
     {
      "title": "日 축구 대굴욕! '톱 여배우와 혼전임신 발표' 일본 대표팀 주장 어쩌나…獨 현지서 혹평 폭발 \"분데스리가서 뛸 수준 아니다\" - Your Field",
@@ -1781,27 +1781,33 @@
      "date": "Mon, 30 Nov 2026 14:03:46 GMT"
     },
     {
+     "title": "'유럽 빅리그 11번째 우승' 韓 축구 이런 커리어 없었다…이강인 또 트로피 번쩍, PSG 리그앙 5연패 → 파리에서만 10개째 - SPOTV NEWS",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02dGxvS1p3aS1XaFNwTzlJWTBqMWlSVFZjZ1Qyc3ZxaF9LTTVfZWd1MjJSSWk4RHBZOU0wend3bDI2cmVrQ0pNUnZzekp6am1XWEh0c3Nkd2Vpa2lndG1sNHNQX2ZQLThrLVRJcWlrUQ?oc=5",
+     "src": "SPOTV NEWS",
+     "date": "Thu, 14 May 2026 07:00:00 GMT"
+    },
+    {
      "title": "배준호 대신 프랑스 명문 간 日 국대 공격수, 리그앙 데뷔골 폭발!...\"그야말로 걸작이었다\" 호평! 정작 팀은 역전패→\"경기 제대로 통제하지 못했어\" - 인터풋볼",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54eHAwSkFXVjZidXBNQlBEdjZnbEh2RldIWEhPSS1hQkxTUmtQSWlWQlNLaHp2N1I0VVJQN3NXLWVtYVpJbDlPLUh2Y3luTVFRNFFmNl91a1R4NXZ3Uk9JNkVzTTFEeXkxQVRMclB6VE92Q0NX?oc=5",
      "src": "인터풋볼",
      "date": "Mon, 30 Nov 2026 19:55:00 GMT"
     },
     {
-     "title": "축구: 툴루즈 원정 나서는 PSG, 리그 1 10연승 도전 - Sortir à Paris",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdlBHdlgteW5Ed3ktNWF6WHRWNDYyNVJvYW5tWnNGX2puQlBkMEVjTkt4TUMyNzhaSHBGZHlKbWJWSVo0djZOQm1CSEhVUjFGcTRRc05BY1c4R3hXVFhHS0NjOWRDODA0RnVkRFFBOUtnbk8wOGVXOTJiQ3EyaWVqNVIzdDBWSmdxNUltX1N0QTZ6d25PdW41T29MUE0xdU0yaHhQenQweGo2TUxkQ3FfVlhKWG9rQ1JNTG8tZlhNTGw?oc=5",
-     "src": "Sortir à Paris",
-     "date": "Mon, 30 Nov 2026 19:47:36 GMT"
-    },
-    {
-     "title": "日 축구 굴욕 \"EPL 가고 싶었지만 현실은 찬밥\"... 日 득점왕, 등 떠밀려 프랑스 릴로 이적 \"UCL 나갈 수 있으니\" - 머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EMXJuZEZTT25fcWtTZk5tamtURk5rdmVnS1g0dlNTUWVZTHBsZXdoaWgyM0pxSmZrNE5lRld5QWl1eDdzUGlhR0pJckdxY2JYVFViOC1Zajk2NXVwWFdwdi0tMzB4RWpzaUHSAW9BVV95cUxQQmVCOTFtMjhSVC1NR3pRMUxRSkM5T1ZhODhvcFVseWxWdy1acjQ3dU1FQUlEeE9BeHo4YXJ2WTFmQ2dHenNfWllZcnB6MGZ6X2t6R0NEcng4aElTby1pX25tWEptM2pFcDZPc0pQT0U?oc=5",
-     "src": "머니투데이",
-     "date": "Mon, 31 Aug 2026 07:00:00 GMT"
+     "title": "2026 파리 생제르맹 PSG 챔피언스리그 결승전, 이강인은? - France.fr",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tdVhzc0Z0bkJNNDNYb0JIcTFRTWxKVHBXQVZsZENZWUdnZUw1WnZKellhaGdIWXdYOFQ2NnNnSE5ta2FEZjFzaDNhWXpzX2hiVlpjeHNWQ2hTQlJsVTVSSmxR?oc=5",
+     "src": "France.fr",
+     "date": "Fri, 29 May 2026 09:12:32 GMT"
     }
    ]
   }
  },
  "kr": [
+  {
+   "title": "축구 막내들도 일본에 졌다... U-17 월드컵 32강서 탈락 - 조선일보",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWTZxMGxwcVlMdjBGVGZzbFNZeDVaUmw0THl1MmlqWGpXQWZXWlZBWUdrc0wyZGY3UHo1cS13TEsyM0hjSy13cWw0VTJFaXpVXzBkR29KRmplbXpweDNObEZTZXJjTXI4TnA0bEdEbVJEQXh4WEY4YlhSVGJIa05tRDlieEFpUTdkMktwN25GdFJNU3ZWUGZvcEJFdlhEUQ?oc=5",
+   "src": "조선일보",
+   "date": "Tue, 01 Dec 2026 13:59:00 GMT"
+  },
   {
    "title": "한국 여자 축구대표팀, 내년 3월 미국 4개국 친선대회 참가…미국·일본·캐나다와 격돌 - 뉴스핌",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3dVJhQllEdXlxUm1WakdJT1IzMDN5RERyNXp3RWJwY2FvU2RhVFNOYjJCbXRmdW9teU5oYmRxTWNfbzkyVXdyV1Z4NDdxU1hJaVBjTHRGaG41NWR0?oc=5",
@@ -1819,12 +1825,6 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbGdnSGVGSXpBd0l5NG5ab1V1cVVpRXJVVTlKNGY2SjE4ajZmLVZrM3MyV0R4WGV5aHdiQWVMTl8zaEdDZ2VJVFFTWi11dlA1R25qcE9iaEYyT1RTNElfT2I0SnZPcUVkS1ZTeXJJWi1IYTJUQTN4eVUwWVEtWURqQ3k1aVN1SGQ2Mmw4Z01SQnpMNXRE?oc=5",
    "src": "Vietnam.vn",
    "date": "Tue, 01 Dec 2026 02:54:29 GMT"
-  },
-  {
-   "title": "축구 막내들도 일본에 졌다... U-17 월드컵 32강서 탈락 - 조선일보",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWTZxMGxwcVlMdjBGVGZzbFNZeDVaUmw0THl1MmlqWGpXQWZXWlZBWUdrc0wyZGY3UHo1cS13TEsyM0hjSy13cWw0VTJFaXpVXzBkR29KRmplbXpweDNObEZTZXJjTXI4TnA0bEdEbVJEQXh4WEY4YlhSVGJIa05tRDlieEFpUTdkMktwN25GdFJNU3ZWUGZvcEJFdlhEUQ?oc=5",
-   "src": "조선일보",
-   "date": "Tue, 01 Dec 2026 13:59:00 GMT"
   },
   {
    "title": "여자축구, 내년 2월 미국 '허렌즈컵' 첫 출전…강호들과 격돌 - https://www.2news.co.kr/",
@@ -1851,28 +1851,28 @@
    "date": "Tue, 01 Dec 2026 19:30:00 GMT"
   },
   {
-   "title": "'조호르는 역시 K리그의 무덤인가' 대전도 대량실점…조호르에 무기력한 1-3 완패 - OSEN",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtaHpmejA1R1JRaWdkbWJLc0hZYnhZU1FxWXRjVjZyTVBQOWFPd2JFUHk1R25PYnd3aGQtQjVxdFVpeHZQRDgzakVGNXpJb0JZSXlSeg?oc=5",
-   "src": "OSEN",
+   "title": "별 중의 별? 슈퍼 루키? 'K리그 대표 지표'는 어떨까, 아디다스 포인트로 본 2026시즌 K리그 MVP-영플레이어상 경쟁 - 스포츠조선",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wTFAySHBBWnEtZl9fWTlpRHVRZTE0YXdCUW5SNXh6Tk5Fdmk0OFQtcEJMV0ZEQnZnMC1YTFBZdWhXd2FBRW1OOUE5TWRsWEtTUlBiUmdlUURCUVZrWlJWSGtnTV9SMTJjQlowcGhlZ19ubDJXMmp6LWQtMHpEQQ?oc=5",
+   "src": "스포츠조선",
+   "date": "Tue, 01 Dec 2026 19:34:29 GMT"
+  },
+  {
+   "title": "'조호르는 역시 K리그의 무덤인가' 대전도 대량실점…조호르에 무기력한 1-3 완패 - 머니투데이",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rcVcyMVRscXFtdUtFbnItQ25tSjdfN0xBUlZHN1oycm1WWUtBZExENVhlWVlNWGZVVE4yM1JiSDJaTkJRbmR4NGE3Zm9VZkRHSWdIUm1uYW5yNXk1cUlFSWJOdi14WW5UY2fSAW9BVV95cUxNc3MxbXdvbEtJTnpvYnZxX0huTzk5UmFwZTY2T2JPa1lfZnZnOFVzM2ZlSVYtM1Q2TC1rT0R1QlZVX3ZKT19DXzF4OXFnVDBteHdYWktTZXZTdU1VWjVXVzRXSmtjTGxjY2ZEbnlUTVU?oc=5",
+   "src": "머니투데이",
    "date": "Tue, 01 Dec 2026 16:35:00 GMT"
+  },
+  {
+   "title": "'동남아'에 또 무릎 꿇은 K리그 - 뉴데일리",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JUXNxc19YZ2w1Q1p0X1phaHY5dTFiXzJDZjBpc0dQU3hyOHh5ZUw3R2w0S0Jna293SkZxb3dvVFJfUVNSTDdWb3JkS0VBblNhbE5oZWp2cENaV044Z0ZQME1UNkk5cmwtTWhleHpjR3M3RVBpcmZNMG1pZ9IBgAFBVV95cUxQV0RDVkxGNVVhY0Zfd1hzX3pIZnlqcHZZZkdPanpxWGwybmszclJ4aTkzRmZTX0dwWWN6MVZMSWgzUl9HVmE1VW5xRnhPcHNrS2hVaEdlMWZibHpjemN6d2xSaU9SUHhpeWk0RWtjSUkwUVBIU2dha0hlSmV2bmRZTQ?oc=5",
+   "src": "뉴데일리",
+   "date": "Tue, 01 Dec 2026 21:55:00 GMT"
   },
   {
    "title": "[현장인터뷰] K리그의 무덤서 사고 치고픈 서진수 \"큰 무대 즐길 줄 아는 선수되어야...계속 성장하고파\" - 스포츠조선",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IaktleFNZSnVRWU80a2FCZnNvVVhmMEhhVXkzX0hqSVh5RnJpMC1qWDQtcDF2aVg1cVFYUVk4Ti1LQU9LMk5SM2Q5Z2VxOXBVdHpyVUo5S2hsTDU4TE4yYmhHWHR3T1d4RnJKallfNElldGtwLUxITEJySHpqZw?oc=5",
    "src": "스포츠조선",
    "date": "Tue, 01 Dec 2026 04:17:47 GMT"
-  },
-  {
-   "title": "[ACLE] 대전, 'K리그 무덤' 말레이 원정서 조호르에 1-3 대패…10위 추락 - 뉴스핌",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GbjdhT3NyWk1ZVGQzU2x6WDRBc01wYV9IN2htSkRxSFlEWDNyWkJRTVBLT1daYU51em5rWFJmVUFfMWNzT253aHFDQmtRQ1pIY2JWYzdjeDNQa3dK?oc=5",
-   "src": "뉴스핌",
-   "date": "Tue, 01 Dec 2026 15:16:00 GMT"
-  },
-  {
-   "title": "별 중의 별? 슈퍼 루키? 'K리그 대표 지표'는 어떨까, 아디다스 포인트로 본 2026시즌 K리그 MVP-영플레이어상 경쟁 - 스포츠조선",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wTFAySHBBWnEtZl9fWTlpRHVRZTE0YXdCUW5SNXh6Tk5Fdmk0OFQtcEJMV0ZEQnZnMC1YTFBZdWhXd2FBRW1OOUE5TWRsWEtTUlBiUmdlUURCUVZrWlJWSGtnTV9SMTJjQlowcGhlZ19ubDJXMmp6LWQtMHpEQQ?oc=5",
-   "src": "스포츠조선",
-   "date": "Tue, 01 Dec 2026 19:34:29 GMT"
   }
  ]
 }
