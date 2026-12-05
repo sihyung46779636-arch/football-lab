@@ -1,9 +1,16 @@
 {
- "updated": "2026-12-05T12:51:58.251Z",
+ "updated": "2026-12-05T15:40:33.122Z",
  "leagues": {
   "epl": {
    "name": "프리미어리그",
    "results": [
+    {
+     "t": "2026-12-05T12:30:00Z",
+     "h": "첼시",
+     "a": "리버풀",
+     "hs": 3,
+     "as": 0
+    },
     {
      "t": "2026-12-03T20:00:00Z",
      "h": "토트넘",
@@ -66,44 +73,9 @@
      "a": "리즈",
      "hs": 2,
      "as": 0
-    },
-    {
-     "t": "2026-12-01T20:00:00Z",
-     "h": "코번트리",
-     "a": "입스위치",
-     "hs": 2,
-     "as": 0
     }
    ],
    "fixtures": [
-    {
-     "t": "2026-12-05T15:00:00Z",
-     "h": "맨유",
-     "a": "코번트리",
-     "hs": null,
-     "as": null
-    },
-    {
-     "t": "2026-12-05T15:00:00Z",
-     "h": "리즈",
-     "a": "입스위치",
-     "hs": null,
-     "as": null
-    },
-    {
-     "t": "2026-12-05T15:00:00Z",
-     "h": "본머스",
-     "a": "헐",
-     "hs": null,
-     "as": null
-    },
-    {
-     "t": "2026-12-05T15:00:00Z",
-     "h": "빌라",
-     "a": "팰리스",
-     "hs": null,
-     "as": null
-    },
     {
      "t": "2026-12-05T17:30:00Z",
      "h": "노팅엄",
@@ -143,6 +115,34 @@
      "t": "2026-12-12T15:00:00Z",
      "h": "입스위치",
      "a": "뉴캐슬",
+     "hs": null,
+     "as": null
+    },
+    {
+     "t": "2026-12-12T15:00:00Z",
+     "h": "리버풀",
+     "a": "리즈",
+     "hs": null,
+     "as": null
+    },
+    {
+     "t": "2026-12-12T15:00:00Z",
+     "h": "풀럼",
+     "a": "브렌트퍼드",
+     "hs": null,
+     "as": null
+    },
+    {
+     "t": "2026-12-12T17:30:00Z",
+     "h": "맨시티",
+     "a": "첼시",
+     "hs": null,
+     "as": null
+    },
+    {
+     "t": "2026-12-13T14:00:00Z",
+     "h": "선덜랜드",
+     "a": "노팅엄",
      "hs": null,
      "as": null
     }
@@ -186,15 +186,24 @@
     },
     {
      "p": 5,
-     "n": "본머스",
-     "g": 13,
+     "n": "리즈",
+     "g": 14,
      "w": 6,
-     "d": 4,
+     "d": 5,
      "l": 3,
-     "pts": 22
+     "pts": 23
     },
     {
      "p": 6,
+     "n": "본머스",
+     "g": 14,
+     "w": 6,
+     "d": 4,
+     "l": 4,
+     "pts": 22
+    },
+    {
+     "p": 7,
      "n": "첼시",
      "g": 14,
      "w": 7,
@@ -203,7 +212,7 @@
      "pts": 22
     },
     {
-     "p": 7,
+     "p": 8,
      "n": "브렌트퍼드",
      "g": 13,
      "w": 5,
@@ -212,16 +221,16 @@
      "pts": 21
     },
     {
-     "p": 8,
-     "n": "리즈",
-     "g": 13,
+     "p": 9,
+     "n": "헐",
+     "g": 14,
      "w": 5,
-     "d": 5,
+     "d": 6,
      "l": 3,
-     "pts": 20
+     "pts": 21
     },
     {
-     "p": 9,
+     "p": 10,
      "n": "토트넘",
      "g": 13,
      "w": 5,
@@ -230,7 +239,7 @@
      "pts": 19
     },
     {
-     "p": 10,
+     "p": 11,
      "n": "뉴캐슬",
      "g": 13,
      "w": 5,
@@ -239,21 +248,12 @@
      "pts": 19
     },
     {
-     "p": 11,
-     "n": "헐",
-     "g": 13,
-     "w": 4,
-     "d": 6,
-     "l": 3,
-     "pts": 18
-    },
-    {
      "p": 12,
      "n": "빌라",
-     "g": 13,
+     "g": 14,
      "w": 4,
      "d": 6,
-     "l": 3,
+     "l": 4,
      "pts": 18
     },
     {
@@ -268,11 +268,11 @@
     {
      "p": 14,
      "n": "코번트리",
-     "g": 13,
+     "g": 14,
      "w": 5,
-     "d": 0,
+     "d": 1,
      "l": 8,
-     "pts": 15
+     "pts": 16
     },
     {
      "p": 15,
@@ -295,14 +295,23 @@
     {
      "p": 17,
      "n": "입스위치",
-     "g": 13,
+     "g": 14,
      "w": 3,
      "d": 3,
-     "l": 7,
+     "l": 8,
      "pts": 12
     },
     {
      "p": 18,
+     "n": "팰리스",
+     "g": 14,
+     "w": 3,
+     "d": 1,
+     "l": 10,
+     "pts": 10
+    },
+    {
+     "p": 19,
      "n": "선덜랜드",
      "g": 13,
      "w": 2,
@@ -311,25 +320,22 @@
      "pts": 9
     },
     {
-     "p": 19,
-     "n": "맨유",
-     "g": 13,
-     "w": 1,
-     "d": 5,
-     "l": 7,
-     "pts": 8
-    },
-    {
      "p": 20,
-     "n": "팰리스",
-     "g": 13,
-     "w": 2,
-     "d": 1,
-     "l": 10,
-     "pts": 7
+     "n": "맨유",
+     "g": 14,
+     "w": 1,
+     "d": 6,
+     "l": 7,
+     "pts": 9
     }
    ],
    "news": [
+    {
+     "title": "중국 축구에 이런 선수가 나오다니…바르셀로나·맨유·토트넘 영입전 조짐, 프로 계약도 안 한 17세 고교생→193cm '중국판 홀란' 등장 - SPOTV NEWS",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45eTRTM1djcFd4LVNNWHBRV3RFNEJmUUt6ZDA1cEhlTVhObXNSVVNrNFFObm9OVnAtMTBobFNyOHBucnJmWlVuOTZ2WUlZQmRuTlhMbDNHclhNTHBOUThRcUQtdXZPaEo4YTFFa2l6bU0?oc=5",
+     "src": "SPOTV NEWS",
+     "date": "Sat, 05 Dec 2026 14:13:53 GMT"
+    },
     {
      "title": "실시간 축구 경기: 첼시 vs 리버풀: 프리미어 리그 14라운드 - Vietnam.vn",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUXcxcVFseWY3SVZUaGVMYzE3ZXNjU3Z4dzkyRXZmNFhIb0FqM2pUVXVxRXo0LVhadnBvRHZpTUVrcEZaVDQtcHVYRzFlekV5S1BpYk1NSHVsWW9OSzZ4NVJ4blFQbkxwWU1hekNMWUNCalJEcmh2ZTktMWw2MHFHVlBKTmRfbnFNSHMyamxFVUI?oc=5",
@@ -349,28 +355,29 @@
      "date": "Sat, 05 Dec 2026 06:19:35 GMT"
     },
     {
+     "title": "[속보] ‘대위기’ 리그 19위 맨유, 분노한 팬들 ‘버스 막기’ 시위 중···경기 시작 눈앞에 두고 발생한 ‘... - 스포츠경향",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5GSzVpcHRGU3ZkeThMVFNVdUxzbVFYald1MjFFdG9uVVZLVlRVM0EzSm1heU9UeHh0SjI2d1FsTjZvMExfZkJEOVV1My1uQzZPZjZRUHM4QWE5c3BnSmfSAWNBVV95cUxOUlNwWnBoWjNMNTg2cU8wQlJhOHdYSjRJZ0h2ZDN4LTdmTkt2Q1NVVXd2dF9XQkd0Rk9nZUp5T3hCc29RdmRCeFd1SjdEd05zLVVIRUVqb25fYWFvUHF2MzVsT0k?oc=5",
+     "src": "스포츠경향",
+     "date": "Sat, 05 Dec 2026 13:40:00 GMT"
+    },
+    {
      "title": "통산 200번째 맞대결인데 왜 ‘192번째 북런던 더비’일까? 아스널·토트넘 117년 라이벌리의 숨은 비밀 - 일간스포츠",
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DOU9YYkZmZ1lTOFpDUksybldTanI4bWNTQ01fdHVLRUZTeWhSU191eFMyUG85aEs2QnV0YS1JMWZhaXZLZ1hYTHhkc0ZuSXJPcFNmbkFpUWlWUTQ?oc=5",
      "src": "일간스포츠",
      "date": "Sat, 05 Dec 2026 02:00:00 GMT"
-    },
-    {
-     "title": "韓 축구 역사상 처음! 손흥민 벽화 이어 ‘동상’ 유력, 토트넘 ‘오피셜’ 공식입장 “2027년 1월 회의→동상 후보 공개 예정” - SPOTV NEWS",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZLXBkbm4zaXBTZnlpTW5ySnVJYkxjLVQwbG1FTzIzams4ZUFaSXFmdDJiYkpfVUNiRlluejZVUlpQM0dWVDd6RDJHaDZyNkktSjlHX2QwUzA5TGY1aHF6ZGhnajRYbWZnVUFTOUtZYlk?oc=5",
-     "src": "SPOTV NEWS",
-     "date": "Sat, 05 Dec 2026 02:43:41 GMT"
-    },
-    {
-     "title": "프리미어리그 시뮬레이터 2026/27 – 승점 계산기·최종 순위 예측 | All Football - 懂球帝",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Wb3Q4bWd1X0tjNVdiNU5fZXpaNU1ZRExVNHppX0RWamE0TkRxNjNCMHQ5WW9tRTN4Wk40VzlXVzlJR3lvV1Z0bnBoVUJhM0tMaDUzZ1BxZ3hkcUJPNnNPaFVjUEcyQjdnRXJXZEtpTDQ?oc=5",
-     "src": "懂球帝",
-     "date": "Fri, 04 Dec 2026 16:53:48 GMT"
     }
    ]
   },
   "laliga": {
    "name": "라리가",
    "results": [
+    {
+     "t": "2026-12-05T13:00:00Z",
+     "h": "라싱",
+     "a": "데포르티보",
+     "hs": 1,
+     "as": 2
+    },
     {
      "t": "2026-12-04T20:00:00Z",
      "h": "알라베스",
@@ -433,30 +440,9 @@
      "a": "알라베스",
      "hs": 1,
      "as": 2
-    },
-    {
-     "t": "2026-11-28T17:30:00Z",
-     "h": "엘체",
-     "a": "아틀레티코",
-     "hs": 2,
-     "as": 3
     }
    ],
    "fixtures": [
-    {
-     "t": "2026-12-05T13:00:00Z",
-     "h": "라싱",
-     "a": "데포르티보",
-     "hs": null,
-     "as": null
-    },
-    {
-     "t": "2026-12-05T15:15:00Z",
-     "h": "라요",
-     "a": "레반테",
-     "hs": null,
-     "as": null
-    },
     {
      "t": "2026-12-05T17:30:00Z",
      "h": "비야레알",
@@ -512,6 +498,20 @@
      "a": "빌바오",
      "hs": 0,
      "as": 0
+    },
+    {
+     "t": "2026-12-11T20:00:00Z",
+     "h": "엘체",
+     "a": "세비야",
+     "hs": null,
+     "as": null
+    },
+    {
+     "t": "2026-12-12T13:00:00Z",
+     "h": "레반테",
+     "a": "알라베스",
+     "hs": null,
+     "as": null
     }
    ],
    "table": [
@@ -581,10 +581,10 @@
     {
      "p": 8,
      "n": "라싱",
-     "g": 14,
+     "g": 15,
      "w": 6,
      "d": 2,
-     "l": 6,
+     "l": 7,
      "pts": 20
     },
     {
@@ -607,6 +607,24 @@
     },
     {
      "p": 11,
+     "n": "데포르티보",
+     "g": 15,
+     "w": 4,
+     "d": 6,
+     "l": 5,
+     "pts": 18
+    },
+    {
+     "p": 12,
+     "n": "라요",
+     "g": 14,
+     "w": 5,
+     "d": 3,
+     "l": 6,
+     "pts": 18
+    },
+    {
+     "p": 13,
      "n": "바르사",
      "g": 15,
      "w": 4,
@@ -615,31 +633,13 @@
      "pts": 17
     },
     {
-     "p": 12,
+     "p": 14,
      "n": "오사수나",
      "g": 14,
      "w": 4,
      "d": 4,
      "l": 6,
      "pts": 16
-    },
-    {
-     "p": 13,
-     "n": "데포르티보",
-     "g": 14,
-     "w": 3,
-     "d": 6,
-     "l": 5,
-     "pts": 15
-    },
-    {
-     "p": 14,
-     "n": "라요",
-     "g": 13,
-     "w": 4,
-     "d": 3,
-     "l": 6,
-     "pts": 15
     },
     {
      "p": 15,
@@ -671,10 +671,10 @@
     {
      "p": 18,
      "n": "레반테",
-     "g": 14,
+     "g": 15,
      "w": 2,
      "d": 6,
-     "l": 6,
+     "l": 7,
      "pts": 12
     },
     {
@@ -728,10 +728,10 @@
      "date": "Mon, 30 Nov 2026 19:30:00 GMT"
     },
     {
-     "title": "나시오날 2010/11 시즌 결과: 전 경기 스코어 | All Football - 懂球帝",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rWERySEVIQk5iWGczZG1wY3dGMTFLMlhSczhlaUxPS1JfTzhrX29fYWotLVFrdGxIMjJGY0lUbnlvYzBPNmo0RFYwbmdHc3dlSlBPOGVQRGl0NmNf?oc=5",
-     "src": "懂球帝",
-     "date": "Sat, 05 Dec 2026 06:06:28 GMT"
+     "title": "“우린 갈 길이 멀다” 이강인 손·발 꽁꽁 묶인 FC 바르셀로나전 시메오네 AT·마드리드 감독도 인정 “상대가 ... - 스포츠경향",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uR2NlSjRnVm56ck9adXhEczBucHhBbzZaV1pianR4YTdlakN4bkl2LXhsTmZxVUdnT0VYT19wZEFTcFdYSGZvS2l1bkdmVnBlWXVDRHFUSUNEY0xtay1RbG9VVdIBY0FVX3lxTE9uR2NlSjRnVm56ck9adXhEczBucHhBbzZaV1pianR4YTdlakN4bkl2LXhsTmZxVUdnT0VYT19wZEFTcFdYSGZvS2l1bkdmVnBlWXVDRHFUSUNEY0xtay1RbG9VVQ?oc=5",
+     "src": "스포츠경향",
+     "date": "Thu, 03 Dec 2026 10:07:00 GMT"
     }
    ]
   },
@@ -811,13 +811,6 @@
    ],
    "fixtures": [
     {
-     "t": "2026-12-05T14:00:00Z",
-     "h": "몬차",
-     "a": "코모",
-     "hs": null,
-     "as": null
-    },
-    {
      "t": "2026-12-05T17:00:00Z",
      "h": "프로시노네",
      "a": "인터",
@@ -879,6 +872,13 @@
      "a": "프로시노네",
      "hs": null,
      "as": null
+    },
+    {
+     "t": "2026-12-12T14:00:00Z",
+     "h": "칼리아리",
+     "a": "베네치아",
+     "hs": null,
+     "as": null
     }
    ],
    "table": [
@@ -921,10 +921,10 @@
     {
      "p": 5,
      "n": "코모",
-     "g": 13,
+     "g": 14,
      "w": 9,
      "d": 2,
-     "l": 2,
+     "l": 3,
      "pts": 29
     },
     {
@@ -1002,11 +1002,11 @@
     {
      "p": 14,
      "n": "몬차",
-     "g": 13,
-     "w": 3,
+     "g": 14,
+     "w": 4,
      "d": 1,
      "l": 9,
-     "pts": 10
+     "pts": 13
     },
     {
      "p": 15,
@@ -1065,40 +1065,40 @@
    ],
    "news": [
     {
+     "title": "아탈란타 대 나폴리 경기 결과 (1-0): 선발 라인업·순위·통계 – 세리에A | All Football - 懂球帝",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtNWlEUFZ2YkZfMlpOaFh1TFN6V0ZoZDJEZlRmOTBfeUNGUGVodzFkWnJyMmRnN0NsZnJwdHRYcGJ0MkhTRllTLTVMQ0dIcW8tNHhz?oc=5",
+     "src": "懂球帝",
+     "date": "Sat, 05 Dec 2026 00:48:30 GMT"
+    },
+    {
      "title": "고티 \"라비오, 세리에A 최고 선수…축구가 믿을 수 없이 쉬워 보인다\" - 懂球帝",
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE10YkZaUGRJS2I0NEU0cDlXVi1rQWJHOXJzbzVzb1ctcTVYYjZKaTl1dEIteHRtX09YSGhlWHF1NldsXzFZV3pZYjFjMzFpVmpvQ3ZSTzRXRQ?oc=5",
      "src": "懂球帝",
      "date": "Tue, 01 Dec 2026 20:40:00 GMT"
     },
     {
-     "title": "말렌이 페널티킥을 실축하면서 로마는 세리에 A 첫 경기에서 패배했다. - Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORW5TQ2Y1ek1kS0pwd2c5UE1xMFhyUElVSllmQ1R4Uzk5RXZZYk9Pak15cXRwUktHVjNORmZQcTNCSVZvbnJDaFFjUXYzaEU4TklueVJpNUZZeElzQUZzNWU5RlBFTHhnTFU5MVhNTXVER0JXbFNjclhxdGlUNTF5dnhsTWQ?oc=5",
-     "src": "Vietnam.vn",
-     "date": "Sat, 05 Dec 2026 05:11:15 GMT"
-    },
-    {
-     "title": "볼로냐, AS 로마 1-0 제압… 세리에A 선두 경쟁 요동 : 해외축구 - 재경일보",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Fd2hLa0drRXNXOFZ4MmlUZ2REX1c0bGNobWU3bjIyWmRRY1N2RGZTYm5Yd05Ka2wtT3pRdUVDODd4dmFlVFg0VjllUQ?oc=5",
-     "src": "재경일보",
-     "date": "Sat, 05 Dec 2026 09:26:32 GMT"
-    },
-    {
-     "title": "우디네세 대 Robur Siena 경기 결과 (1-0): 선발 라인업·순위·통계 – 세리에A | All Football - 懂球帝",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51ZEp2NEJhdGFnU0JOTU13S1A1dURmcGlWbVkzYWh0RzlURTNITXZDVnltU090U0RoVVJoQm1EcWJSOWlYTHA0dEtzcWpfVzllejVj?oc=5",
+     "title": "AC 밀란 대 파르마 실시간 중계, TV 채널, 킥오프 & 선발 라인업 (세리에A) | All Football - 懂球帝",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zNDZqV0tScUpXZkVZZzc3S3lhLTNPTmp4d1M4YTVSNDJINXJ3M3cxOV9xZC16UDZQZ0JjcHM2WTRzdnF6LUJhZV83ZXg5OU54SXdnblEtTkYyWERtV1ozUVFsTXdrVDdkc24wRmpudWJ4dw?oc=5",
      "src": "懂球帝",
-     "date": "Sat, 05 Dec 2026 06:06:14 GMT"
+     "date": "Sat, 05 Dec 2026 10:12:27 GMT"
     },
     {
-     "title": "오늘의 축구 라이브스코어 – 실시간 축구 스코어·오늘 경기 결과 | All Football - 懂球帝",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uQUpSMUw2blMxYUkzNWNBbk1nbzFlc0thLTF6STBQSkM1NF9Odmx0QXQ0ME5TakMwYmVDQUdYa1p0Tm04Y3d3Yk5LcGQ0RW40SlRYSUhjQzlrOEk?oc=5",
+     "title": "Balerdi, 로마 첫 패배 후 \"이번 패배가 우리를 깨울 수 있다\" - 懂球帝",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04QWo0MEd4aF9EV0FvZXB6SERuTEdsWm5tZExjYnpJcFdMbldqUVowQTExa25laFYzNGF6bjV0aWI5V1R4cTJHWV9Qbk04aUU?oc=5",
      "src": "懂球帝",
-     "date": "Fri, 04 Dec 2026 20:42:45 GMT"
+     "date": "Fri, 04 Dec 2026 22:18:00 GMT"
     },
     {
-     "title": "나폴리 대 레체 실시간 중계, TV 채널, 킥오프 & 선발 라인업 (세리에A) | All Football - 懂球帝",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6aEhYdlVpZDhtTDZIU3NyU0k0MUpXOVp2TmJ0QTQ4cjQ0WjZMQ1Q0bXQ3MjJNQTlKVFVTN1c5cHY1aU5NVkw1X01QSlVMQVhWUWhwNDE0LVluSzQta2FvdGVoVFo1ejc2anIza295R0NlcFE?oc=5",
+     "title": "세리에A: 알파조 시세, 6골로 밀란의 리그 최다 득점자 - 懂球帝",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4xYnBvdExqTHUxQ1dQTlo0SlFFbl9YU29NNy03alhWM2RhQ2pmMy1oY0h3SHBIZ1MxNVk5aHVzMml5X3NuMnJDVGdCUUJpUWJ1TlpOR3RwZw?oc=5",
      "src": "懂球帝",
-     "date": "Sat, 05 Dec 2026 05:17:36 GMT"
+     "date": "Mon, 30 Nov 2026 12:59:00 GMT"
+    },
+    {
+     "title": "세리에A: 볼로냐, 로마전 선발 라인업 공개 - 懂球帝",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EVlFPM01Kc3RZLVRWaUtLMktzY2dpMjVRNFAxWDdxR2Y2LUN0MTUwR2Y4dmFsNmZrSGY0OXRDUGxBVTAxSVR4S1JrZFJ6TWZkd0RZTDFXcw?oc=5",
+     "src": "懂球帝",
+     "date": "Fri, 04 Dec 2026 16:50:00 GMT"
     }
    ]
   },
@@ -1178,41 +1178,6 @@
    ],
    "fixtures": [
     {
-     "t": "2026-12-05T14:30:00Z",
-     "h": "우니온",
-     "a": "함부르크",
-     "hs": null,
-     "as": null
-    },
-    {
-     "t": "2026-12-05T14:30:00Z",
-     "h": "레버쿠젠",
-     "a": "묀헨글라트바흐",
-     "hs": null,
-     "as": null
-    },
-    {
-     "t": "2026-12-05T14:30:00Z",
-     "h": "라이프치히",
-     "a": "마인츠",
-     "hs": null,
-     "as": null
-    },
-    {
-     "t": "2026-12-05T14:30:00Z",
-     "h": "프라이부르크",
-     "a": "호펜하임",
-     "hs": null,
-     "as": null
-    },
-    {
-     "t": "2026-12-05T14:30:00Z",
-     "h": "아우크스부르크",
-     "a": "쾰른",
-     "hs": null,
-     "as": null
-    },
-    {
      "t": "2026-12-05T17:30:00Z",
      "h": "프랑크푸르트",
      "a": "브레멘",
@@ -1246,6 +1211,41 @@
      "a": "엘버스베르크",
      "hs": null,
      "as": null
+    },
+    {
+     "t": "2026-12-12T14:30:00Z",
+     "h": "슈투트가르트",
+     "a": "우니온",
+     "hs": null,
+     "as": null
+    },
+    {
+     "t": "2026-12-12T14:30:00Z",
+     "h": "도르트문트",
+     "a": "아우크스부르크",
+     "hs": null,
+     "as": null
+    },
+    {
+     "t": "2026-12-12T14:30:00Z",
+     "h": "쾰른",
+     "a": "라이프치히",
+     "hs": null,
+     "as": null
+    },
+    {
+     "t": "2026-12-12T17:30:00Z",
+     "h": "묀헨글라트바흐",
+     "a": "프랑크푸르트",
+     "hs": null,
+     "as": null
+    },
+    {
+     "t": "2026-12-13T14:30:00Z",
+     "h": "마인츠",
+     "a": "프라이부르크",
+     "hs": null,
+     "as": null
     }
    ],
    "table": [
@@ -1260,6 +1260,15 @@
     },
     {
      "p": 2,
+     "n": "프라이부르크",
+     "g": 12,
+     "w": 7,
+     "d": 3,
+     "l": 2,
+     "pts": 24
+    },
+    {
+     "p": 3,
      "n": "도르트문트",
      "g": 11,
      "w": 7,
@@ -1268,30 +1277,21 @@
      "pts": 24
     },
     {
-     "p": 3,
-     "n": "프라이부르크",
-     "g": 11,
-     "w": 7,
-     "d": 2,
-     "l": 2,
-     "pts": 23
-    },
-    {
      "p": 4,
      "n": "라이프치히",
-     "g": 11,
+     "g": 12,
      "w": 7,
-     "d": 1,
+     "d": 2,
      "l": 3,
-     "pts": 22
+     "pts": 23
     },
     {
      "p": 5,
      "n": "레버쿠젠",
-     "g": 11,
+     "g": 12,
      "w": 7,
      "d": 1,
-     "l": 3,
+     "l": 4,
      "pts": 22
     },
     {
@@ -1305,6 +1305,15 @@
     },
     {
      "p": 7,
+     "n": "아우크스부르크",
+     "g": 12,
+     "w": 4,
+     "d": 4,
+     "l": 4,
+     "pts": 16
+    },
+    {
+     "p": 8,
      "n": "프랑크푸르트",
      "g": 11,
      "w": 4,
@@ -1313,16 +1322,16 @@
      "pts": 16
     },
     {
-     "p": 8,
-     "n": "아우크스부르크",
-     "g": 11,
-     "w": 4,
-     "d": 3,
+     "p": 9,
+     "n": "쾰른",
+     "g": 12,
+     "w": 3,
+     "d": 5,
      "l": 4,
-     "pts": 15
+     "pts": 14
     },
     {
-     "p": 9,
+     "p": 10,
      "n": "슈투트가르트",
      "g": 11,
      "w": 4,
@@ -1331,16 +1340,25 @@
      "pts": 14
     },
     {
-     "p": 10,
-     "n": "쾰른",
-     "g": 11,
-     "w": 3,
-     "d": 4,
-     "l": 4,
-     "pts": 13
+     "p": 11,
+     "n": "마인츠",
+     "g": 12,
+     "w": 4,
+     "d": 2,
+     "l": 6,
+     "pts": 14
     },
     {
-     "p": 11,
+     "p": 12,
+     "n": "함부르크",
+     "g": 12,
+     "w": 4,
+     "d": 2,
+     "l": 6,
+     "pts": 14
+    },
+    {
+     "p": 13,
      "n": "파더보른",
      "g": 12,
      "w": 3,
@@ -1349,16 +1367,16 @@
      "pts": 13
     },
     {
-     "p": 12,
-     "n": "마인츠",
-     "g": 11,
+     "p": 14,
+     "n": "호펜하임",
+     "g": 12,
      "w": 4,
      "d": 1,
-     "l": 6,
+     "l": 7,
      "pts": 13
     },
     {
-     "p": 13,
+     "p": 15,
      "n": "엘버스베르크",
      "g": 11,
      "w": 4,
@@ -1367,49 +1385,31 @@
      "pts": 13
     },
     {
-     "p": 14,
-     "n": "함부르크",
-     "g": 11,
-     "w": 4,
-     "d": 1,
-     "l": 6,
-     "pts": 13
-    },
-    {
-     "p": 15,
-     "n": "호펜하임",
-     "g": 11,
-     "w": 4,
-     "d": 0,
-     "l": 7,
-     "pts": 12
-    },
-    {
      "p": 16,
+     "n": "묀헨글라트바흐",
+     "g": 12,
+     "w": 2,
+     "d": 2,
+     "l": 8,
+     "pts": 8
+    },
+    {
+     "p": 17,
+     "n": "우니온",
+     "g": 12,
+     "w": 1,
+     "d": 5,
+     "l": 6,
+     "pts": 8
+    },
+    {
+     "p": 18,
      "n": "샬케",
      "g": 11,
      "w": 1,
      "d": 4,
      "l": 6,
      "pts": 7
-    },
-    {
-     "p": 17,
-     "n": "우니온",
-     "g": 11,
-     "w": 1,
-     "d": 4,
-     "l": 6,
-     "pts": 7
-    },
-    {
-     "p": 18,
-     "n": "묀헨글라트바흐",
-     "g": 11,
-     "w": 1,
-     "d": 2,
-     "l": 8,
-     "pts": 5
     }
    ],
    "news": [
@@ -1420,16 +1420,16 @@
      "date": "Sat, 05 Dec 2026 09:37:22 GMT"
     },
     {
-     "title": "'김민재 풀타임' 뮌헨, 파더보른 1-0 꺾고 개막 12경기째 무패 - 연합뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRYnE4R2xSTGFSQ3h5amsyWE9uNVBiMWI3dWRuNkptd0xhTXp5MDY2YkpSQ09jaHdWd1hxUlUwZGYtdFRHaFBRV2k1VHBHX2RQdmNGWDNxVFk0MDDSAWBBVV95cUxOeUxNa2NtRlI3OUdSMEdFZUNCZ2xqYVVBQ1I0N2VFZ2pUaHRQN3J2QVVuZzB1RUdBaFdocU4tN0otandZbGZueG9vX29hQmJaOW9Sb2tON2hKY1ZuTnRSdkU?oc=5",
-     "src": "연합뉴스",
-     "date": "Fri, 04 Dec 2026 22:27:01 GMT"
-    },
-    {
      "title": "“포켓몬으로 축구 중계도 가능”…분데스리가의 AI 실험 [AWS 리인벤트 2026] - 서울경제",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81bnNUYTUwOTZCWlQ4WHQwdnBIbG9oQVA4cWF3dzRjc3VMcWp3OEdSS2VvcUZmTDRXRGNZYVpIbVNyTThJVXMxMVh2OGNiY3pNWEHSAVNBVV95cUxOM2xLa1FaZDlsdm5Nd3AxcmF2TTQ5dkFmWkdsd0VUdmh0cDAxTE5aUHQxNnYzdFRFWjRrYXlhbmdDQXcxYU1NQ01JUHV2RmdtTnRkWQ?oc=5",
      "src": "서울경제",
      "date": "Wed, 02 Dec 2026 21:00:00 GMT"
+    },
+    {
+     "title": "'김민재 풀타임' 뮌헨, 파더보른 1-0 꺾고 개막 12경기째 무패 - 연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRYnE4R2xSTGFSQ3h5amsyWE9uNVBiMWI3dWRuNkptd0xhTXp5MDY2YkpSQ09jaHdWd1hxUlUwZGYtdFRHaFBRV2k1VHBHX2RQdmNGWDNxVFk0MDDSAWBBVV95cUxOeUxNa2NtRlI3OUdSMEdFZUNCZ2xqYVVBQ1I0N2VFZ2pUaHRQN3J2QVVuZzB1RUdBaFdocU4tN0otandZbGZueG9vX29hQmJaOW9Sb2tON2hKY1ZuTnRSdkU?oc=5",
+     "src": "연합뉴스",
+     "date": "Fri, 04 Dec 2026 22:27:01 GMT"
     },
     {
      "title": "[분데스·리뷰] 김민재 ‘선발+90분 풀타임’ 활약, 무실점으로 팀 승리 이바지→바이에른 뮌헨, 파더보른에 1-... - 스포츠경향",
@@ -1763,10 +1763,10 @@
    ],
    "news": [
     {
-     "title": "Ligue 1+ 축구 중계 일정 (프랑스) – 오늘 경기 편성표 | All Football - 懂球帝",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vcXRTZjVKTEp1U05ZeGhJQ1I4T21wUVJleERCRmVVRThjYm5aamJUbWU0dFp2dDNrX3FUc20yY2ctVVBSU1ZqYXptaWN3ZEY5ZUJ2c3RsTXVJNnpGbkRv?oc=5",
+     "title": "렌 대 로리앙 실시간 중계, TV 채널, 킥오프 & 선발 라인업 (리그1) | All Football - 懂球帝",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uaHY0ekYzTDNHMk5Ic2FvZEpyTlYycW5vYlYtVlBRVkNWQ3BFRF9GS3laY192T2ozcEJuUklHUU9aVVhNczJ6M1pwMUxCS01zelB2UUhHd3pZeU1GRzFFWmRUTmtXQjFCaEViQWZ2WlcydmtzbVE?oc=5",
      "src": "懂球帝",
-     "date": "Mon, 30 Nov 2026 14:03:46 GMT"
+     "date": "Sat, 05 Dec 2026 02:35:36 GMT"
     },
     {
      "title": "축구: 툴루즈 원정 나서는 PSG, 리그 1 10연승 도전 - Sortir à Paris",
@@ -1781,16 +1781,16 @@
      "date": "Thu, 14 May 2026 07:00:00 GMT"
     },
     {
+     "title": "Ligue 1+ 축구 중계 일정 (프랑스) – 오늘 경기 편성표 | All Football - 懂球帝",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vcXRTZjVKTEp1U05ZeGhJQ1I4T21wUVJleERCRmVVRThjYm5aamJUbWU0dFp2dDNrX3FUc20yY2ctVVBSU1ZqYXptaWN3ZEY5ZUJ2c3RsTXVJNnpGbkRv?oc=5",
+     "src": "懂球帝",
+     "date": "Mon, 30 Nov 2026 14:03:46 GMT"
+    },
+    {
      "title": "2026 파리 생제르맹 PSG 챔피언스리그 결승전, 이강인은? - France.fr",
      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tdVhzc0Z0bkJNNDNYb0JIcTFRTWxKVHBXQVZsZENZWUdnZUw1WnZKellhaGdIWXdYOFQ2NnNnSE5ta2FEZjFzaDNhWXpzX2hiVlpjeHNWQ2hTQlJsVTVSSmxR?oc=5",
      "src": "France.fr",
      "date": "Fri, 29 May 2026 09:12:32 GMT"
-    },
-    {
-     "title": "로리앙 대 디종 FCO 경기 결과 (2-3): 선발 라인업·순위·통계 – 리그1 | All Football - 懂球帝",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wUGN3M2p6RW5sUWNPdXRQTGozZ2RYZEJTdXVMSG8xZXBSQ3k2ZEQ1LV9rLWxpR3R2TUZ3c0RKWVdmTFJvaEZWVzF0S0dlc2IxT09J?oc=5",
-     "src": "懂球帝",
-     "date": "Wed, 02 Dec 2026 07:30:54 GMT"
     },
     {
      "title": "이강인 프랑스 리그앙 26라운드 베스트11 선정 - 한겨레",
@@ -1809,34 +1809,34 @@
    "date": "Wed, 02 Dec 2026 03:36:38 GMT"
   },
   {
-   "title": "손흥민이 35세 되는 아시안컵…모레노호, 세대교체 속도 낼까 - 쿠키뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHa1VHSl9yMVpBV2E1dE51U3ZqUERBRFJiVmVyNVFzaHNEN3daZjVwa3J5QTY0NDktQmg1OWhKM1l2bGlQbUE5WlJfM0dSc2hsN1VfamgxdHlYN0dPX1dkVFhhNA?oc=5",
-   "src": "쿠키뉴스",
-   "date": "Thu, 03 Dec 2026 21:00:06 GMT"
+   "title": "베트남 축구 국가대표팀: 김상식 감독과 베트남 축구협회는 재계약 시 어떤 계획을 세우고 있을까? - Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcUNadGhKMVFrMVpBNmljd3FHc3JEN1NqODhZTHZpY08za1hoMnV1OUNwNVQzU3ZHczhvOVFUaWRvNUFVaG1KVG16S0ZVRld1VWVVeHkzR0VneUZ0M2w3YlQ0Q2tWTUJVM3BwRjdkdDQ5aWFYYk8wUFBncDM5Vm1XbXFGaUJwdk9mWk5reHdoTVhiZk9RdzF3?oc=5",
+   "src": "Vietnam.vn",
+   "date": "Fri, 04 Dec 2026 23:40:26 GMT"
   },
   {
-   "title": "'대한민국 역대 최장수 사령탑' 벤투 파격 결정, 전북 현대로 전격 취임...포르투갈 매체 \"연봉 35억\" - 스포츠조선",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBUMUp6MGx3Z0ZFUnl0N3JicVpOczlSOHhfR2VERXBSSGJzV3RiS3NJQlI4Z1JETy0tUTRzSDNiN2REZDY5Qng2VG9NSUdQNDFEOGwyT2xRQzkzRmtic0Zpa3BpdEpVWHhFNjhidUhFS1QxakFXTVN5RHdZNFF5dw?oc=5",
-   "src": "스포츠조선",
-   "date": "Fri, 04 Dec 2026 09:05:10 GMT"
+   "title": "모레노, 한국 축구대표팀 정식 사령탑 선임…2027 아시안컵까지(종합) - 연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xazNEV1JPenZaVXpvRTBqZ0JpZnZpQzg2QzdzSmJtYnVFN1pHa1F2Y0p5d1hJTUtaMjJNOFdUU3d3dUtYLUNhUEE3ckFONFA1cU4yYVpzVnQxREnSAWBBVV95cUxNaHJVQi1yMGE2M3JuS0JiSFR0Y0Vyc1VNcEF6eFBudWFQZ0xuSHhaUlE2UE5PQUY2WTFtR1Z3NUhzUmRCN0oxcDU1b0RQaHNkR1AxWGNSbzNzQ1RpdmZkQWE?oc=5",
+   "src": "연합뉴스",
+   "date": "Wed, 02 Dec 2026 05:34:02 GMT"
   },
   {
-   "title": "대한축구협회, 이사회 열고 모레노 감독과 2027 아시안컵까지 재계약 승인 - 스포츠월드",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mYmV6ekRtMVRJSkxETFAxSFBUT3VyV2VPTS1JeHdvVzQyVUVyUEFmVER2elMwbXJlbEZ2Qko0d2hJQTRXZ3NtbmstekZ5ZGRyMUU4SzdGQkFWLUpoOXNHZFNn?oc=5",
-   "src": "스포츠월드",
-   "date": "Wed, 02 Dec 2026 03:16:19 GMT"
+   "title": "“대표팀 못 뽑힐까 두려웠다”…월드컵 압박감 벗어던진 34세 네이마르, 11경기 6골 2도움 부활 비결 - 일간스포츠",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50SUhwajA5bWhfSW1ia2pkd3hWSHo5dWxGdUg0UnFLMy05LU5qclpxVEdkLVZwdU9DejJoQXVQQjVCS3BvZkZTSTVIOHUyM2g4VjZZVnlIVGo1bkk?oc=5",
+   "src": "일간스포츠",
+   "date": "Sat, 05 Dec 2026 04:00:00 GMT"
   },
   {
-   "title": "모레노, 2027 아시안컵까지 맡는다…축구대표팀 정식 사령탑 선임 - 연합뉴스TV",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yZnc2ZDJQYW9ONzluLXJkRVFHX1NXeUxCNks5RjBFc3FNYUtPbGlIY0pJQmlrNzhoT3VHYjQteXYwYWhVVVp5a1RpRkVnb1hlQm5zT0tWb2gxY2VQdExfYnJnYkRkMTg?oc=5",
-   "src": "연합뉴스TV",
-   "date": "Wed, 02 Dec 2026 03:59:00 GMT"
+   "title": "로베르토 모레노, 한국축구 대표팀 정식 감독 선임 - 굿모닝충청",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ra0ItUTlTS2gtLWlEa3pDT3VqNUl6MnctZDdPTG9pOElQMXpjdWgzdFJXbFVrZjhGTk1aR1NKNWlIV2JBQnlJYlFKaVdreElhc1JybjVjYnlIM25hN1VlbWVfZzE1ai1XWFBsZGljMTZnQQ?oc=5",
+   "src": "굿모닝충청",
+   "date": "Wed, 02 Dec 2026 07:04:37 GMT"
   },
   {
-   "title": "\"韓 대표팀 계속 이끌다니…너무 기쁘다\" 모레노 감독 직접 소감 발표 \"축구협회에 감사해\" - 네이트",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fVEJMRXh2RXBkbHVRTUxyRjVrbHp1Um9sODFoOTRpcUluRDZoRU9FT1hObkRfSHdNaWE0VHVINDNMZDQ3TkpTNmdlbDNBVlNlNDEyX3J3?oc=5",
-   "src": "네이트",
-   "date": "Wed, 02 Dec 2026 05:50:00 GMT"
+   "title": "정식 선임된 모레노 감독 \"대한민국을 위해 큰일 이루겠다\" - MBC 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Ic1czeGk3WVhxb01FVmJwd0hIS0RsY1hZS25zbklrWV9oWmJrNXE1SlVHR0x2NXMzb2JvTkh5NFlMN1F5RDFWVGc1d2kyTzc2TWlWek1VaVV3cGppaGdoQ01jNmw4NlJkWklpMXo1empoY0t3VkHSAXZBVV95cUxOUTZlcV9hYWhRbVI0QmV2bm5GcmxHbkRSZTk4MXhfQmNFVkxpUXVnVVVTbmlxS0ZZX0p4RjVKaHVTVDllajFlNGYyS29adkRoVDR1bGVPSDNqdGtELWg5S1p0UkJ6Ymctc3FfTm1qTkhleEVHT3NR?oc=5",
+   "src": "MBC 뉴스",
+   "date": "Wed, 02 Dec 2026 05:09:29 GMT"
   },
   {
    "title": "대구, 강등 1년 만에 K리그1 승격…서울이랜드 2-0 완파(종합) - 뉴시스",
@@ -1845,34 +1845,34 @@
    "date": "Sat, 05 Dec 2026 09:33:00 GMT"
   },
   {
-   "title": "'굿바이 김천 상무' 구단 역사의 마지막 경기서 포항 4-1 대파...안양도 광주 1-0 꺾고 유종의 미(종합) - 머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93NnNXWXBiSkQ0em5JV0NMLXZ6bFFjUy1Pc0pnR01YQTFUb0g0aVp0cTNTUDRjOThQZDZraXgtT3hZajJLc1ZyaUljenZZLUh5ank5RmlDMVd6SHRLTUM4bGUxYTFiM0tfZVHSAW9BVV95cUxOODNlZFNFOEY2UmVzN2FiSUx0d2lDeWJiTkpOdy14V0MtS2FlUFlmN2dqS3NJSy1JbnIzYXc2WUN6RFBjbUczMEtyRFNZR2dBa2c1TWRuUFhtczlrU2lGcW9DbHhSWWdTcmxPekdROEk?oc=5",
-   "src": "머니투데이",
-   "date": "Sat, 05 Dec 2026 07:04:00 GMT"
-  },
-  {
-   "title": "[현장목소리] 웃으며 지휘봉 내려놓은 주승진 감독, 추후 'K리그 재도전' 의지...겨우내 밀린 공부 각오 \"더 많이 노력해, 다시 뵐 수 있길\" - 스포탈코리아",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaFVNT0JkVjdTcTF2NG1uclVGZDU4NWtUYWZrWWtVTjQ5OHlkUFVrZm5nQWNSY015SHE1U3dENjFnZWhQWGpjWGwxRmlpdHJ3SXpSZW1BX1ptbWtCMHY2ZzBOb2NZbjVoeEtYX3E3MDQwLVVJODNzQnRsNnd0cFZ6Tkt3?oc=5",
-   "src": "스포탈코리아",
-   "date": "Sat, 05 Dec 2026 08:45:38 GMT"
-  },
-  {
-   "title": "[프로축구] '우중혈투' 김천, 포항 4-1 완파로 K리그1 유종의 미 거둬 - 뉴스핌",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SeVlwQXNUYW45NHd3am1FLUJWOEtieDdrSHJIR2pXX055R0pOMEVQY09BRWhGWXhTS2ZpZ2thUlVCOGFqN2VueFZJZmpUdXBycU8zaU1OSTBJclVi?oc=5",
-   "src": "뉴스핌",
-   "date": "Sat, 05 Dec 2026 07:33:00 GMT"
-  },
-  {
-   "title": "[K리그1 38R] '마테우스 PK골' FC안양, 광주FC와 홈 최종전 1-0 승…8위+3연속 무패로 시즌 종료 - 네이트",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MQ2k2OG1ZeVhtME55VjdJYTNoNml3LVM1RC1MbjZBT3J6ZkVhUjhBRDFuemV4YUNydFVvZzh1YWxheUw0SXYyVHB4X0N2NFo3bmIxanJn?oc=5",
-   "src": "네이트",
-   "date": "Sat, 05 Dec 2026 07:00:00 GMT"
+   "title": "[축구] K리그1 꼴찌 광주, 최종전서 안양에 0-1 패배 - 천지일보",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kODJ6MVNlQWp3VEFadk56YXFLQVloMHNQbi16cmIyc2R5NTJqeGtCYjhQV0ZTajJHdXRjY0ZFck9yT2ZiWFlJNHZCM0M1TWc3am5ENWhSNk9NWFJDQVA5UkFBazlvQ2hyWkE?oc=5",
+   "src": "천지일보",
+   "date": "Sat, 05 Dec 2026 09:39:51 GMT"
   },
   {
    "title": "승강 PO 앞둔 K리그1 최하위 광주, 최종전서 안양에 0-1 패배 - 뉴시스",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83RzV2UHZVVkxjQVkyM1BjVGFaMV9ybUU5ZDNOZDNkdzVxaTF6cm9EdmExdW5KamVNdUxHdmhWeVNvVVVPUmc4aVFta2tCdnBPQzBnVmNqQlhiWUNuQWNRa9IBeEFVX3lxTE8tWDhEM2tuM19nVUtsYlc1eFFVN1pBbGsxanlHMnZTWnp4WFlXdnlyOGpUeHd0dTEycEpnV1hJYi1GN0Jjbk1YSE9PM1VXTGpGRGROb1N4eVFDb1VvZjE3Y19qLVdnZ0RmRWlDZ0twckxMYkVFOWE5RQ?oc=5",
    "src": "뉴시스",
    "date": "Sat, 05 Dec 2026 07:25:18 GMT"
+  },
+  {
+   "title": "안양, 마테우스 골로 광주 꺾고 8위로 시즌 마쳐...부천은 제주에 완패 11위 - 중부일보",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BV2NzOUU5MFdhajNtMFl6Z3ZMeXBVb1RrcUpjME5vZzd3SVVWbTBXYkE2eTNhWnRuWm9uNFFERGM3ai1jYVZjZ24wQ0xxOFJIWmg1TGJuVFpWbHg1NERvY2MtZGtNRno2Ny0za1NFUQ?oc=5",
+   "src": "중부일보",
+   "date": "Sat, 05 Dec 2026 11:37:59 GMT"
+  },
+  {
+   "title": "벤버지가 K리그로?…포르투갈 매체 깜짝 보도 “전북과 3년 계약” - 스포츠월드",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtLUltSzJkdEJBMHhOY3o3SEVwVlFFN2pZWk5QUS1fSndYUVV5STZyNkUyaWs0bG1IWFBhNndiLTZ4NmJfTWFRUGd6MkpWNC1waW5BMm9QWE1PMUY4ZE5tMTdn?oc=5",
+   "src": "스포츠월드",
+   "date": "Fri, 04 Dec 2026 06:11:24 GMT"
+  },
+  {
+   "title": "벤투 감독, K리그1 전북 맡는다 - 네이트",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFByaUoyZ2xETXRpeHBlQVd5TkRzM2RTS3FOWHhYVHRaY2xLWlRyVGFOT0gwam9sTGRDYy10WW1sbmRHZU5HM3oyVVVDclgtWW93N0VjZjdmWEpSbkdJQ2lNaXhlMzNFckw4cGVfMkQ4clFhbEY5a000YQ?oc=5",
+   "src": "네이트",
+   "date": "Fri, 04 Dec 2026 08:23:00 GMT"
   }
  ]
 }
